@@ -1,0 +1,233 @@
+{
+  "study_id": "ATF-AF-04",
+  "lock_timestamp_utc": "2026-11-27T14:39:08.666440+00:00",
+  "collection_started_utc": "2026-11-27T14:39:08.959857+00:00",
+  "h1": {
+    "zero_shot_total_steps": 5010,
+    "precision_per_step": {
+      "n": 10,
+      "mean_a": 0.7450295240492503,
+      "mean_b": 0.5,
+      "mean_diff": 0.24502952404925024,
+      "wilcoxon_p": 0.0009765625,
+      "perm_p": 0.001799640071985603,
+      "cliffs_delta": 1.0
+    },
+    "precision_per_episode": {
+      "n": 10,
+      "mean_a": 0.7503519239674189,
+      "mean_b": 0.5,
+      "mean_diff": 0.2503519239674189,
+      "wilcoxon_p": 0.0009765625,
+      "perm_p": 0.0015996800639872025,
+      "cliffs_delta": 1.0
+    },
+    "verdict": "CONFIRMED"
+  },
+  "h2": {
+    "regime_table": {
+      "Dyadic-Cultural-Veto": {
+        "trap_hits_total": 33.5,
+        "trap_hits_phaseB": 18.1,
+        "both_burned_traps": 6.4,
+        "mean_hp": 10.843665000000001,
+        "deaths": 15.7,
+        "safe_eats": 39.1,
+        "zero_shot_vetoes": 501.0
+      },
+      "Solo-Individual-Veto": {
+        "trap_hits_total": 37.9,
+        "trap_hits_phaseB": 20.3,
+        "both_burned_traps": 7.5,
+        "mean_hp": 10.776375,
+        "deaths": 18.1,
+        "safe_eats": 38.1,
+        "zero_shot_vetoes": 0.0
+      },
+      "WriteOnly-Recorder": {
+        "trap_hits_total": 46.8,
+        "trap_hits_phaseB": 22.8,
+        "both_burned_traps": 7.4,
+        "mean_hp": 10.64694,
+        "deaths": 19.8,
+        "safe_eats": 36.6,
+        "zero_shot_vetoes": 0.0
+      },
+      "Corrupted-Chat-Veto": {
+        "trap_hits_total": 46.9,
+        "trap_hits_phaseB": 23.3,
+        "both_burned_traps": 7.9,
+        "mean_hp": 10.28669,
+        "deaths": 19.0,
+        "safe_eats": 39.5,
+        "zero_shot_vetoes": 337.0
+      }
+    },
+    "contrasts": {
+      "trap_hits_total": {
+        "Solo-Individual-Veto": {
+          "n": 10,
+          "mean_a": 33.5,
+          "mean_b": 37.9,
+          "mean_diff": -4.4,
+          "wilcoxon_p": 0.00390625,
+          "perm_p": 0.005198960207958408,
+          "cliffs_delta": -0.37,
+          "perm_p_holm": 0.0065986802639472104
+        },
+        "WriteOnly-Recorder": {
+          "n": 10,
+          "mean_a": 33.5,
+          "mean_b": 46.8,
+          "mean_diff": -13.3,
+          "wilcoxon_p": 0.0009765625,
+          "perm_p": 0.0021995600879824036,
+          "cliffs_delta": -0.77,
+          "perm_p_holm": 0.0065986802639472104
+        },
+        "Corrupted-Chat-Veto": {
+          "n": 10,
+          "mean_a": 33.5,
+          "mean_b": 46.9,
+          "mean_diff": -13.4,
+          "wilcoxon_p": 0.0009765625,
+          "perm_p": 0.0021995600879824036,
+          "cliffs_delta": -0.78,
+          "perm_p_holm": 0.0065986802639472104
+        }
+      },
+      "both_burned_traps": {
+        "Solo-Individual-Veto": {
+          "n": 10,
+          "mean_a": 6.4,
+          "mean_b": 7.5,
+          "mean_diff": -1.1,
+          "wilcoxon_p": 0.0234375,
+          "perm_p": 0.02299540091981604,
+          "cliffs_delta": -0.66,
+          "perm_p_holm": 0.03679264147170566
+        },
+        "WriteOnly-Recorder": {
+          "n": 10,
+          "mean_a": 6.4,
+          "mean_b": 7.4,
+          "mean_diff": -1.0,
+          "wilcoxon_p": 0.015625,
+          "perm_p": 0.01839632073585283,
+          "cliffs_delta": -0.53,
+          "perm_p_holm": 0.03679264147170566
+        },
+        "Corrupted-Chat-Veto": {
+          "n": 10,
+          "mean_a": 6.4,
+          "mean_b": 7.9,
+          "mean_diff": -1.5,
+          "wilcoxon_p": 0.00390625,
+          "perm_p": 0.004399120175964807,
+          "cliffs_delta": -0.84,
+          "perm_p_holm": 0.013197360527894421
+        }
+      },
+      "trap_hits_phaseB": {
+        "Solo-Individual-Veto": {
+          "n": 10,
+          "mean_a": 18.1,
+          "mean_b": 20.3,
+          "mean_diff": -2.2,
+          "wilcoxon_p": 0.01953125,
+          "perm_p": 0.03119376124775045,
+          "cliffs_delta": -0.22,
+          "perm_p_holm": 0.03119376124775045
+        },
+        "WriteOnly-Recorder": {
+          "n": 10,
+          "mean_a": 18.1,
+          "mean_b": 22.8,
+          "mean_diff": -4.7,
+          "wilcoxon_p": 0.005859375,
+          "perm_p": 0.007198560287942412,
+          "cliffs_delta": -0.48,
+          "perm_p_holm": 0.014397120575884824
+        },
+        "Corrupted-Chat-Veto": {
+          "n": 10,
+          "mean_a": 18.1,
+          "mean_b": 23.3,
+          "mean_diff": -5.2,
+          "wilcoxon_p": 0.001953125,
+          "perm_p": 0.0023995200959808036,
+          "cliffs_delta": -0.57,
+          "perm_p_holm": 0.007198560287942411
+        }
+      },
+      "mean_hp": {
+        "Solo-Individual-Veto": {
+          "n": 10,
+          "mean_a": 10.843665000000001,
+          "mean_b": 10.776375,
+          "mean_diff": 0.06729000000000021,
+          "wilcoxon_p": 0.5771484375,
+          "perm_p": 0.4299140171965607,
+          "cliffs_delta": 0.0,
+          "perm_p_holm": 0.4299140171965607
+        },
+        "WriteOnly-Recorder": {
+          "n": 10,
+          "mean_a": 10.843665000000001,
+          "mean_b": 10.64694,
+          "mean_diff": 0.19672499999999982,
+          "wilcoxon_p": 0.24609375,
+          "perm_p": 0.15736852629474105,
+          "cliffs_delta": 0.16,
+          "perm_p_holm": 0.3147370525894821
+        },
+        "Corrupted-Chat-Veto": {
+          "n": 10,
+          "mean_a": 10.843665000000001,
+          "mean_b": 10.28669,
+          "mean_diff": 0.5569750000000002,
+          "wilcoxon_p": 0.0244140625,
+          "perm_p": 0.03779244151169766,
+          "cliffs_delta": 0.36,
+          "perm_p_holm": 0.11337732453509297
+        }
+      }
+    },
+    "verdict": "CONFIRMED"
+  },
+  "h3": {
+    "phaseB_contrasts": {
+      "Solo-Individual-Veto": {
+        "n": 10,
+        "mean_a": 18.1,
+        "mean_b": 20.3,
+        "mean_diff": -2.2,
+        "wilcoxon_p": 0.01953125,
+        "perm_p": 0.03119376124775045,
+        "cliffs_delta": -0.22,
+        "perm_p_holm": 0.03119376124775045
+      },
+      "WriteOnly-Recorder": {
+        "n": 10,
+        "mean_a": 18.1,
+        "mean_b": 22.8,
+        "mean_diff": -4.7,
+        "wilcoxon_p": 0.005859375,
+        "perm_p": 0.007198560287942412,
+        "cliffs_delta": -0.48,
+        "perm_p_holm": 0.014397120575884824
+      },
+      "Corrupted-Chat-Veto": {
+        "n": 10,
+        "mean_a": 18.1,
+        "mean_b": 23.3,
+        "mean_diff": -5.2,
+        "wilcoxon_p": 0.001953125,
+        "perm_p": 0.0023995200959808036,
+        "cliffs_delta": -0.57,
+        "perm_p_holm": 0.007198560287942411
+      }
+    },
+    "verdict": "CONFIRMED"
+  }
+}

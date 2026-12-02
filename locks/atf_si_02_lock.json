@@ -1,0 +1,11 @@
+{
+  "experiment_id": "ATF-SI-02",
+  "created_utc": "2026-11-27T16:30:45.611830+00:00",
+  "bundle_sha256": "e03fb6de0d2f80440c3ade19a6cde57ff144166090c5b1832bff83eb6b444f72",
+  "files": {
+    "PREREGISTRATION.md": "dee603ec8c95cbd15b430377e4f2bed8cbd7aee5960b60f91c4d5d8743f1ea58",
+    "prereg_manifest.json": "dc6dcaaf6ec9905fdd54bf2d67ee5349a6b9b14f0329f759d9753262e61a16eb",
+    "episodic_sleep_bench.py": "dbe32cba80277ddab958ab2f4da2731dcc1aacfea2970d51f57a1a8098d1b932",
+    "analyze_episodic_sleep.py": "3815b70e7d72e50f59727f265824bc885e4e7480b259746e0b34b65b1735ac02"
+  }
+}

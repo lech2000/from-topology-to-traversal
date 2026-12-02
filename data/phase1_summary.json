@@ -1,0 +1,1152 @@
+{
+  "adam": {
+    "plans_all": {
+      "label": "adam_all",
+      "n": 1147,
+      "realized_n": 860,
+      "realized_rate": 0.7497820401046208,
+      "realized_ci95": [
+        0.7262423714036618,
+        0.7741935483870968
+      ],
+      "mean_score": 0.7954664341761116,
+      "mean_score_ci95": [
+        0.7743633391455972,
+        0.8163825196163907
+      ],
+      "mean_pred_error": 0.30112641673931995,
+      "mean_pred_error_ci95": [
+        0.2888757628596338,
+        0.3130507628596338
+      ],
+      "median_elapsed": 14.0,
+      "spearman_err_rho": -0.10923271669222645,
+      "spearman_err_p": 0.00021015237460575022,
+      "spearman_score_rho": 0.022824936583466935,
+      "spearman_score_p": 0.4399493540765076,
+      "early_err_mean": 0.3353298429319372,
+      "late_err_mean": 0.28939267015706804,
+      "err_cliffs_delta_late_vs_early": -0.1650996409089663,
+      "err_mw_p": 7.816900359547772e-05,
+      "early_score_mean": 0.7640052356020943,
+      "late_score_mean": 0.7949476439790576,
+      "score_cliffs_delta_late_vs_early": 0.05534387763493325,
+      "score_mw_p": 0.08589849444869704,
+      "calibration": {
+        "n": 867,
+        "brier": 0.19751029988465976,
+        "auc": 0.6690502009313006,
+        "spearman_r": 0.278242716517103,
+        "spearman_p": 7.03967237760865e-17,
+        "mean_expected_p": 0.7263760092272203,
+        "mean_actual_realized": 0.7035755478662054
+      },
+      "imaginal_continuity": {
+        "n": 778,
+        "continuity_rate_realized": 0.7649063032367973,
+        "continuity_rate_failed": 0.5863874345549738,
+        "odds_ratio": 2.2949663561076603,
+        "fisher_p": 3.1195035442257966e-06,
+        "cos_realized_mean": 0.8130495013888548,
+        "cos_failed_mean": 0.6631440436662519,
+        "cos_cliffs_delta": 0.17867049599971457,
+        "cos_mw_p": 0.00017740727517656337
+      },
+      "by_kind": {
+        "build_nest_shelter": {
+          "n": 174,
+          "realized_rate": 0.6609195402298851,
+          "mean_score": 0.7586206896551724,
+          "mean_pred_error": 0.288051724137931,
+          "mean_elapsed": 41.747126436781606
+        },
+        "craft_tool_upgrade": {
+          "n": 4,
+          "realized_rate": 0.0,
+          "mean_score": 0.0,
+          "mean_pred_error": 0.318,
+          "mean_elapsed": 103.0
+        },
+        "explore_new_frontier": {
+          "n": 53,
+          "realized_rate": 0.6981132075471698,
+          "mean_score": 0.7537735849056604,
+          "mean_pred_error": 0.36526415094339626,
+          "mean_elapsed": 39.528301886792455
+        },
+        "forage_and_eat": {
+          "n": 346,
+          "realized_rate": 0.7861271676300579,
+          "mean_score": 0.8186416184971098,
+          "mean_pred_error": 0.26106647398843935,
+          "mean_elapsed": 33.30346820809248
+        },
+        "help_or_feed_peer": {
+          "n": 250,
+          "realized_rate": 0.596,
+          "mean_score": 0.6157999999999999,
+          "mean_pred_error": 0.45876799999999995,
+          "mean_elapsed": 45.108
+        },
+        "seek_rain_shelter": {
+          "n": 40,
+          "realized_rate": 0.925,
+          "mean_score": 0.925,
+          "mean_pred_error": 0.18672500000000003,
+          "mean_elapsed": 13.05
+        },
+        "take_cover_and_heal": {
+          "n": 280,
+          "realized_rate": 0.8928571428571429,
+          "mean_score": 0.9508928571428571,
+          "mean_pred_error": 0.22196428571428573,
+          "mean_elapsed": 8.896428571428572
+        }
+      }
+    },
+    "plans_frozen_engine": {
+      "label": "adam_frozen_engine_10h",
+      "n": 1028,
+      "realized_n": 785,
+      "realized_rate": 0.7636186770428015,
+      "realized_ci95": [
+        0.7363813229571985,
+        0.7898832684824902
+      ],
+      "mean_score": 0.8085116731517511,
+      "mean_score_ci95": [
+        0.7864107490272374,
+        0.8304574416342413
+      ],
+      "mean_pred_error": 0.2881381322957199,
+      "mean_pred_error_ci95": [
+        0.2753750486381323,
+        0.30100875486381323
+      ],
+      "median_elapsed": 11.0,
+      "spearman_err_rho": -0.01273914521013667,
+      "spearman_err_p": 0.6832973963290474,
+      "spearman_score_rho": -0.03649536712132143,
+      "spearman_score_p": 0.24236482207987953,
+      "early_err_mean": 0.28605847953216373,
+      "late_err_mean": 0.2847982456140351,
+      "err_cliffs_delta_late_vs_early": -0.07863103177045928,
+      "err_mw_p": 0.07466239517228143,
+      "early_score_mean": 0.8273391812865497,
+      "late_score_mean": 0.7892397660818712,
+      "score_cliffs_delta_late_vs_early": -0.017954242330973633,
+      "score_mw_p": 0.5828593553474111,
+      "calibration": {
+        "n": 748,
+        "brier": 0.18800320855614971,
+        "auc": 0.6936290641042516,
+        "spearman_r": 0.31357689667588295,
+        "spearman_p": 1.5724922903195183e-18,
+        "mean_expected_p": 0.737644385026738,
+        "mean_actual_realized": 0.7152406417112299
+      },
+      "imaginal_continuity": {
+        "n": 675,
+        "continuity_rate_realized": 0.781190019193858,
+        "continuity_rate_failed": 0.5844155844155844,
+        "odds_ratio": 2.5387914230019493,
+        "fisher_p": 2.4084935129135882e-06,
+        "cos_realized_mean": 0.8307486838846262,
+        "cos_failed_mean": 0.6704545318705298,
+        "cos_cliffs_delta": 0.20289403494777775,
+        "cos_mw_p": 0.00011074461153685395
+      },
+      "by_kind": {
+        "build_nest_shelter": {
+          "n": 132,
+          "realized_rate": 0.6818181818181818,
+          "mean_score": 0.7803030303030303,
+          "mean_pred_error": 0.25906060606060605,
+          "mean_elapsed": 39.20454545454545
+        },
+        "craft_tool_upgrade": {
+          "n": 4,
+          "realized_rate": 0.0,
+          "mean_score": 0.0,
+          "mean_pred_error": 0.318,
+          "mean_elapsed": 103.0
+        },
+        "explore_new_frontier": {
+          "n": 35,
+          "realized_rate": 0.6285714285714286,
+          "mean_score": 0.7128571428571429,
+          "mean_pred_error": 0.3681142857142858,
+          "mean_elapsed": 39.628571428571426
+        },
+        "forage_and_eat": {
+          "n": 322,
+          "realized_rate": 0.8043478260869565,
+          "mean_score": 0.8322981366459627,
+          "mean_pred_error": 0.2500310559006211,
+          "mean_elapsed": 31.152173913043477
+        },
+        "help_or_feed_peer": {
+          "n": 215,
+          "realized_rate": 0.5906976744186047,
+          "mean_score": 0.6137209302325581,
+          "mean_pred_error": 0.4545348837209302,
+          "mean_elapsed": 44.818604651162794
+        },
+        "seek_rain_shelter": {
+          "n": 40,
+          "realized_rate": 0.925,
+          "mean_score": 0.925,
+          "mean_pred_error": 0.18672500000000003,
+          "mean_elapsed": 13.05
+        },
+        "take_cover_and_heal": {
+          "n": 280,
+          "realized_rate": 0.8928571428571429,
+          "mean_score": 0.9508928571428571,
+          "mean_pred_error": 0.22196428571428573,
+          "mean_elapsed": 8.896428571428572
+        }
+      }
+    },
+    "plans_frozen_w2": {
+      "label": "adam_frozen_bot_w2",
+      "n": 524,
+      "realized_n": 390,
+      "realized_rate": 0.7442748091603053,
+      "realized_ci95": [
+        0.7080152671755725,
+        0.7805343511450382
+      ],
+      "mean_score": 0.7687022900763358,
+      "mean_score_ci95": [
+        0.733659828244275,
+        0.8016655534351146
+      ],
+      "mean_pred_error": 0.3052977099236641,
+      "mean_pred_error_ci95": [
+        0.2854558683206107,
+        0.3264233778625954
+      ],
+      "median_elapsed": 11.0,
+      "spearman_err_rho": -0.026745587231885613,
+      "spearman_err_p": 0.5412779194837076,
+      "spearman_score_rho": 0.019561362325919037,
+      "spearman_score_p": 0.6550530869714937,
+      "early_err_mean": 0.3484367816091954,
+      "late_err_mean": 0.3031206896551724,
+      "err_cliffs_delta_late_vs_early": -0.13912009512485138,
+      "err_mw_p": 0.02476565301905512,
+      "early_score_mean": 0.7248850574712644,
+      "late_score_mean": 0.764367816091954,
+      "score_cliffs_delta_late_vs_early": 0.03953626634958383,
+      "score_mw_p": 0.41704753982631315,
+      "calibration": {
+        "n": 479,
+        "brier": 0.1779173528183716,
+        "auc": 0.7248837413354392,
+        "spearman_r": 0.3527305833527809,
+        "spearman_p": 1.7641602078447257e-15,
+        "mean_expected_p": 0.7392693110647182,
+        "mean_actual_realized": 0.7265135699373695
+      },
+      "imaginal_continuity": {
+        "n": 350,
+        "continuity_rate_realized": 0.7649253731343284,
+        "continuity_rate_failed": 0.4878048780487805,
+        "odds_ratio": 3.4166666666666665,
+        "fisher_p": 3.953351631906955e-06,
+        "cos_realized_mean": 0.8266975315260459,
+        "cos_failed_mean": 0.6025758987319105,
+        "cos_cliffs_delta": 0.29878048780487804,
+        "cos_mw_p": 3.678701819714992e-05
+      },
+      "by_kind": {
+        "craft_tool_upgrade": {
+          "n": 4,
+          "realized_rate": 0.0,
+          "mean_score": 0.0,
+          "mean_pred_error": 0.318,
+          "mean_elapsed": 103.0
+        },
+        "explore_new_frontier": {
+          "n": 34,
+          "realized_rate": 0.6176470588235294,
+          "mean_score": 0.7044117647058823,
+          "mean_pred_error": 0.37335294117647055,
+          "mean_elapsed": 40.088235294117645
+        },
+        "forage_and_eat": {
+          "n": 246,
+          "realized_rate": 0.8333333333333334,
+          "mean_score": 0.8497967479674796,
+          "mean_pred_error": 0.22561788617886178,
+          "mean_elapsed": 28.552845528455286
+        },
+        "help_or_feed_peer": {
+          "n": 163,
+          "realized_rate": 0.5705521472392638,
+          "mean_score": 0.5941717791411043,
+          "mean_pred_error": 0.46078527607361963,
+          "mean_elapsed": 46.32515337423313
+        },
+        "seek_rain_shelter": {
+          "n": 32,
+          "realized_rate": 0.90625,
+          "mean_score": 0.90625,
+          "mean_pred_error": 0.18031250000000001,
+          "mean_elapsed": 14.3125
+        },
+        "take_cover_and_heal": {
+          "n": 45,
+          "realized_rate": 0.9333333333333333,
+          "mean_score": 0.9766666666666667,
+          "mean_pred_error": 0.2140000000000001,
+          "mean_elapsed": 4.888888888888889
+        }
+      }
+    },
+    "asymmetry": {
+      "n": 867,
+      "pre_action": {
+        "ext_auc": 0.6144734324169165,
+        "int_auc": 0.6526440007654526,
+        "delta_auc": 0.03817056834853605,
+        "perm_p": 0.005997001499250375,
+        "ext_info_bits": 0.029956612705655083,
+        "int_info_bits": 0.04257832845794729,
+        "delta_info_bits": 0.012621715752292206
+      },
+      "full_lifecycle": {
+        "ext_auc": 0.9754034572941251,
+        "int_auc": 0.9757479109523506,
+        "delta_auc": 0.00034445365822544094,
+        "perm_p": 0.43228385807096453,
+        "ext_info_bits": 0.5882417489188758,
+        "int_info_bits": 0.5906872846403194,
+        "delta_info_bits": 0.0024455357214435702
+      }
+    },
+    "prism_geom": {
+      "n_protos": 15,
+      "total_activations": 1880,
+      "born_total": 49,
+      "pairwise_cos_mean": 0.16779496186735918,
+      "pairwise_cos_std": 0.1946702893690324,
+      "pairwise_cos_min": 2.8213062191251127e-05,
+      "pairwise_cos_max": 0.9748314353400054,
+      "effective_dim_PR": 8.863601754467187,
+      "pc1_var": 0.2004658785737152,
+      "pc2_var": 0.15589023373550304,
+      "keys": [
+        "p000000",
+        "p000001",
+        "p000002",
+        "p000003",
+        "p000004",
+        "p000005",
+        "p000006",
+        "p000007",
+        "p000008",
+        "p000009",
+        "p000010",
+        "p000011",
+        "p000012",
+        "p000013",
+        "p000014"
+      ],
+      "acts": [
+        301,
+        329,
+        32,
+        34,
+        3,
+        114,
+        95,
+        4,
+        2,
+        13,
+        18,
+        202,
+        61,
+        65,
+        7
+      ]
+    },
+    "language": {
+      "total_phrases": 3772,
+      "utterances_logged": 3498,
+      "phonemic_tier": 2,
+      "imaginal_names_n": 15,
+      "heard_images_n": 51,
+      "shared_words_n": 11,
+      "lexical_adoptions_total": 18,
+      "shared_by_slot": {
+        "pred": 3,
+        "img": 6,
+        "obj": 2
+      },
+      "mean_purity": 0.7845454545454544,
+      "median_n_heard": 6.0,
+      "adoptions_ordered": [
+        [
+          13885245,
+          "obj",
+          "ли-ти",
+          "mud"
+        ],
+        [
+          13889336,
+          "obj",
+          "у-ы-м-м-у-м-нм",
+          "wooden_axe"
+        ],
+        [
+          13897583,
+          "pred",
+          "со-са",
+          "social_calm"
+        ],
+        [
+          13897781,
+          "pred",
+          "ша-кэ",
+          "food_context"
+        ],
+        [
+          13901030,
+          "pred",
+          "тэ-сэ-зо",
+          "danger_context"
+        ],
+        [
+          13902999,
+          "img",
+          "ли-ла",
+          "образ ip000013"
+        ],
+        [
+          13904605,
+          "img",
+          "эл-ти",
+          "образ ip000011"
+        ],
+        [
+          13908653,
+          "img",
+          "эл-ка",
+          "образ ip000006"
+        ],
+        [
+          13912562,
+          "img",
+          "ма-да",
+          "образ ip000000"
+        ],
+        [
+          13912643,
+          "img",
+          "си-ка",
+          "образ ip000001"
+        ],
+        [
+          13925123,
+          "img",
+          "та-ом-ар",
+          "образ ip000005"
+        ]
+      ],
+      "slot3_rate_early": 0.0,
+      "slot3_rate_late": 0.5557461406518011,
+      "phrase_entropy_bits_early": 2.1516361413699654,
+      "phrase_entropy_bits_late": 6.297884482030829
+    },
+    "pain_events_n": 677,
+    "bot_counts": {
+      "eva_share_food": 33,
+      "proto_syntax_heard": 3988,
+      "proto_syntax_uttered": 3498,
+      "peer_rescue_act": 427,
+      "nociception_pain_hit": 697,
+      "peer_tend_wounds": 60,
+      "self_unstuck_escape": 727
+    },
+    "self_model": {
+      "tom_settled": 47098,
+      "tom_accurate": 15117,
+      "tom_acc": 0.3209690432714765,
+      "tom_brier": 0.513,
+      "agency_counts": {
+        "self": 3517,
+        "other_peer": 4100,
+        "world": 1555
+      },
+      "agency_self_precision": 0.693,
+      "cf_regrets": 8985,
+      "cf_reliefs": 6629,
+      "cf_neutral": 6761,
+      "autobio_chapters_total": 1242,
+      "autobio_recalls": 7737,
+      "nest": {
+        "anchor": {
+          "x": 6132,
+          "z": 6399
+        },
+        "blocks_contributed": 207,
+        "nights_sheltered": 350,
+        "is_raining": true,
+        "is_thundering": false,
+        "has_roof": true,
+        "wall_sides": 3,
+        "exposure_discomfort": 0.0,
+        "rains_sheltered": 983,
+        "roof_blocks_built": 33
+      },
+      "shared_plans_total": 182,
+      "shared_plans_realized": 123,
+      "shared_plan_rate": 0.6758241758241759,
+      "sleep_rehearsals": 496,
+      "brainstem_fly": {
+        "neurons": 166700,
+        "stereo_left_events": 6219,
+        "stereo_right_events": 4905,
+        "reflexes_triggered": 335,
+        "saccades_triggered": 980,
+        "mb_dopamine_updates": 15235,
+        "mb_valence": -0.822,
+        "mb_intuition": {
+          "food": -0.722,
+          "nest": -0.702,
+          "peer": -0.589,
+          "danger": -0.342
+        },
+        "mb_weights": {
+          "food": -0.856,
+          "nest": -0.856,
+          "peer": -0.856,
+          "danger": -0.856
+        },
+        "cx_epg_hz": 14.13,
+        "cx_compass_lock": 1.0
+      }
+    }
+  },
+  "eve": {
+    "plans_all": {
+      "label": "eve_all",
+      "n": 1390,
+      "realized_n": 1021,
+      "realized_rate": 0.7345323741007195,
+      "realized_ci95": [
+        0.7115107913669064,
+        0.7575539568345324
+      ],
+      "mean_score": 0.7910863309352517,
+      "mean_score_ci95": [
+        0.7714352517985611,
+        0.8108161870503598
+      ],
+      "mean_pred_error": 0.2830251798561151,
+      "mean_pred_error_ci95": [
+        0.271949190647482,
+        0.2940727877697842
+      ],
+      "median_elapsed": 25.0,
+      "spearman_err_rho": 0.14556427146316833,
+      "spearman_err_p": 5.002944222608614e-08,
+      "spearman_score_rho": -0.1369065338312663,
+      "spearman_score_p": 2.9944324844701636e-07,
+      "early_err_mean": 0.2445961123110151,
+      "late_err_mean": 0.31820086393088554,
+      "err_cliffs_delta_late_vs_early": 0.20527221753145278,
+      "err_mw_p": 6.412310080708525e-08,
+      "early_score_mean": 0.841900647948164,
+      "late_score_mean": 0.7051835853131749,
+      "score_cliffs_delta_late_vs_early": -0.1424739584548139,
+      "score_mw_p": 1.8565156145573367e-06,
+      "calibration": {
+        "n": 1126,
+        "brier": 0.18559827619893426,
+        "auc": 0.7056410256410256,
+        "spearman_r": 0.3415130027282959,
+        "spearman_p": 3.732792919377773e-32,
+        "mean_expected_p": 0.7385603907637656,
+        "mean_actual_realized": 0.7113676731793961
+      },
+      "imaginal_continuity": {
+        "n": 1329,
+        "continuity_rate_realized": 0.6632231404958677,
+        "continuity_rate_failed": 0.4986149584487535,
+        "odds_ratio": 1.9802658486707567,
+        "fisher_p": 6.070446291945897e-08,
+        "cos_realized_mean": 0.7639890534705129,
+        "cos_failed_mean": 0.6624701512236304,
+        "cos_cliffs_delta": 0.17174229069847302,
+        "cos_mw_p": 1.3866329216999616e-06
+      },
+      "by_kind": {
+        "build_nest_shelter": {
+          "n": 379,
+          "realized_rate": 0.7783641160949868,
+          "mean_score": 0.8403693931398417,
+          "mean_pred_error": 0.23662532981530346,
+          "mean_elapsed": 34.41160949868074
+        },
+        "craft_tool_upgrade": {
+          "n": 8,
+          "realized_rate": 0.375,
+          "mean_score": 0.625,
+          "mean_pred_error": 0.302875,
+          "mean_elapsed": 59.0
+        },
+        "explore_new_frontier": {
+          "n": 159,
+          "realized_rate": 0.7735849056603774,
+          "mean_score": 0.8116981132075471,
+          "mean_pred_error": 0.26528301886792455,
+          "mean_elapsed": 35.106918238993714
+        },
+        "forage_and_eat": {
+          "n": 236,
+          "realized_rate": 0.5169491525423728,
+          "mean_score": 0.6199152542372882,
+          "mean_pred_error": 0.37968220338983044,
+          "mean_elapsed": 53.894067796610166
+        },
+        "help_or_feed_peer": {
+          "n": 272,
+          "realized_rate": 0.6911764705882353,
+          "mean_score": 0.7012867647058824,
+          "mean_pred_error": 0.3594338235294118,
+          "mean_elapsed": 38.4264705882353
+        },
+        "seek_rain_shelter": {
+          "n": 72,
+          "realized_rate": 0.9722222222222222,
+          "mean_score": 0.9791666666666666,
+          "mean_pred_error": 0.11847222222222224,
+          "mean_elapsed": 9.347222222222221
+        },
+        "take_cover_and_heal": {
+          "n": 264,
+          "realized_rate": 0.8333333333333334,
+          "mean_score": 0.9071969696969697,
+          "mean_pred_error": 0.239469696969697,
+          "mean_elapsed": 17.518939393939394
+        }
+      }
+    },
+    "plans_frozen_engine": {
+      "label": "eve_frozen_engine_10h",
+      "n": 1133,
+      "realized_n": 830,
+      "realized_rate": 0.732568402471315,
+      "realized_ci95": [
+        0.7069505736981465,
+        0.7572815533980582
+      ],
+      "mean_score": 0.7845189761694615,
+      "mean_score_ci95": [
+        0.7620379523389232,
+        0.8066286407766992
+      ],
+      "mean_pred_error": 0.28388702559576345,
+      "mean_pred_error_ci95": [
+        0.271258561341571,
+        0.2961518755516328
+      ],
+      "median_elapsed": 23.0,
+      "spearman_err_rho": 0.2401152765854888,
+      "spearman_err_p": 2.5366725317885676e-16,
+      "spearman_score_rho": -0.18234521113780236,
+      "spearman_score_p": 6.294140501177557e-10,
+      "early_err_mean": 0.23681167108753318,
+      "late_err_mean": 0.3269336870026525,
+      "err_cliffs_delta_late_vs_early": 0.2780009709489267,
+      "err_mw_p": 3.8783015422859695e-11,
+      "early_score_mean": 0.8311671087533157,
+      "late_score_mean": 0.6908222811671088,
+      "score_cliffs_delta_late_vs_early": -0.1506378008710397,
+      "score_mw_p": 7.939925353813924e-06,
+      "calibration": {
+        "n": 869,
+        "brier": 0.18285100575373991,
+        "auc": 0.729470219634154,
+        "spearman_r": 0.3806551813416897,
+        "spearman_p": 2.3936521671354913e-31,
+        "mean_expected_p": 0.7291484464902186,
+        "mean_actual_realized": 0.7019562715765247
+      },
+      "imaginal_continuity": {
+        "n": 1076,
+        "continuity_rate_realized": 0.6923076923076923,
+        "continuity_rate_failed": 0.5067567567567568,
+        "odds_ratio": 2.19,
+        "fisher_p": 2.4301817989569143e-08,
+        "cos_realized_mean": 0.7892842034667131,
+        "cos_failed_mean": 0.6764483985611921,
+        "cos_cliffs_delta": 0.18814535689535689,
+        "cos_mw_p": 1.774650540310499e-06
+      },
+      "by_kind": {
+        "build_nest_shelter": {
+          "n": 243,
+          "realized_rate": 0.8189300411522634,
+          "mean_score": 0.8621399176954733,
+          "mean_pred_error": 0.20052674897119338,
+          "mean_elapsed": 30.102880658436213
+        },
+        "craft_tool_upgrade": {
+          "n": 8,
+          "realized_rate": 0.375,
+          "mean_score": 0.625,
+          "mean_pred_error": 0.302875,
+          "mean_elapsed": 59.0
+        },
+        "explore_new_frontier": {
+          "n": 141,
+          "realized_rate": 0.7446808510638298,
+          "mean_score": 0.787659574468085,
+          "mean_pred_error": 0.28301418439716314,
+          "mean_elapsed": 36.354609929078016
+        },
+        "forage_and_eat": {
+          "n": 184,
+          "realized_rate": 0.5054347826086957,
+          "mean_score": 0.6008152173913043,
+          "mean_pred_error": 0.38262500000000005,
+          "mean_elapsed": 53.80978260869565
+        },
+        "help_or_feed_peer": {
+          "n": 221,
+          "realized_rate": 0.6334841628959276,
+          "mean_score": 0.6459276018099548,
+          "mean_pred_error": 0.400158371040724,
+          "mean_elapsed": 41.84615384615385
+        },
+        "seek_rain_shelter": {
+          "n": 72,
+          "realized_rate": 0.9722222222222222,
+          "mean_score": 0.9791666666666666,
+          "mean_pred_error": 0.11847222222222224,
+          "mean_elapsed": 9.347222222222221
+        },
+        "take_cover_and_heal": {
+          "n": 264,
+          "realized_rate": 0.8333333333333334,
+          "mean_score": 0.9071969696969697,
+          "mean_pred_error": 0.239469696969697,
+          "mean_elapsed": 17.518939393939394
+        }
+      }
+    },
+    "plans_frozen_w2": {
+      "label": "eve_frozen_bot_w2",
+      "n": 580,
+      "realized_n": 392,
+      "realized_rate": 0.6758620689655173,
+      "realized_ci95": [
+        0.6362068965517241,
+        0.7137931034482758
+      ],
+      "mean_score": 0.7180344827586208,
+      "mean_score_ci95": [
+        0.6837043103448275,
+        0.7526038793103448
+      ],
+      "mean_pred_error": 0.3245551724137931,
+      "mean_pred_error_ci95": [
+        0.3066999137931034,
+        0.34209219827586207
+      ],
+      "median_elapsed": 28.0,
+      "spearman_err_rho": 0.04684257018082777,
+      "spearman_err_p": 0.2600372461104584,
+      "spearman_score_rho": -0.1754005603010293,
+      "spearman_score_p": 2.1562181626664386e-05,
+      "early_err_mean": 0.333440414507772,
+      "late_err_mean": 0.3602642487046632,
+      "err_cliffs_delta_late_vs_early": 0.07986791591720584,
+      "err_mw_p": 0.1748293635875906,
+      "early_score_mean": 0.7565803108808289,
+      "late_score_mean": 0.5836787564766839,
+      "score_cliffs_delta_late_vs_early": -0.19364278235657334,
+      "score_mw_p": 0.00011350820321558103,
+      "calibration": {
+        "n": 546,
+        "brier": 0.1962218131868132,
+        "auc": 0.7173392228793891,
+        "spearman_r": 0.3781219620242637,
+        "spearman_p": 5.317734604230225e-20,
+        "mean_expected_p": 0.6805384615384615,
+        "mean_actual_realized": 0.6611721611721612
+      },
+      "imaginal_continuity": {
+        "n": 577,
+        "continuity_rate_realized": 0.6410256410256411,
+        "continuity_rate_failed": 0.45989304812834225,
+        "odds_ratio": 2.0971760797342194,
+        "fisher_p": 4.7044079982089994e-05,
+        "cos_realized_mean": 0.7559257637812261,
+        "cos_failed_mean": 0.6671249169073041,
+        "cos_cliffs_delta": 0.16355409296585768,
+        "cos_mw_p": 0.0014226849806795035
+      },
+      "by_kind": {
+        "craft_tool_upgrade": {
+          "n": 8,
+          "realized_rate": 0.375,
+          "mean_score": 0.625,
+          "mean_pred_error": 0.302875,
+          "mean_elapsed": 59.0
+        },
+        "explore_new_frontier": {
+          "n": 137,
+          "realized_rate": 0.7445255474452555,
+          "mean_score": 0.7832846715328466,
+          "mean_pred_error": 0.2882335766423358,
+          "mean_elapsed": 36.42335766423358
+        },
+        "forage_and_eat": {
+          "n": 135,
+          "realized_rate": 0.4740740740740741,
+          "mean_score": 0.5674074074074074,
+          "mean_pred_error": 0.38121481481481484,
+          "mean_elapsed": 54.55555555555556
+        },
+        "help_or_feed_peer": {
+          "n": 197,
+          "realized_rate": 0.6345177664974619,
+          "mean_score": 0.6484771573604061,
+          "mean_pred_error": 0.40254822335025386,
+          "mean_elapsed": 41.63451776649746
+        },
+        "seek_rain_shelter": {
+          "n": 69,
+          "realized_rate": 0.9710144927536232,
+          "mean_score": 0.9782608695652174,
+          "mean_pred_error": 0.11166666666666666,
+          "mean_elapsed": 8.318840579710145
+        },
+        "take_cover_and_heal": {
+          "n": 34,
+          "realized_rate": 0.9117647058823529,
+          "mean_score": 0.95,
+          "mean_pred_error": 0.2311764705882353,
+          "mean_elapsed": 14.264705882352942
+        }
+      }
+    },
+    "asymmetry": {
+      "n": 1126,
+      "pre_action": {
+        "ext_auc": 0.6640276577355229,
+        "int_auc": 0.7095784116008835,
+        "delta_auc": 0.04555075386536067,
+        "perm_p": 0.0004997501249375312,
+        "ext_info_bits": 0.0615784017543618,
+        "int_info_bits": 0.0757458885510156,
+        "delta_info_bits": 0.014167486796653805
+      },
+      "full_lifecycle": {
+        "ext_auc": 0.993542687025833,
+        "int_auc": 0.9909190435033132,
+        "delta_auc": -0.0026236435225198695,
+        "perm_p": 0.9955022488755623,
+        "ext_info_bits": 0.6806399173079953,
+        "int_info_bits": 0.6800212524739675,
+        "delta_info_bits": -0.0006186648340278378
+      }
+    },
+    "prism_geom": {
+      "n_protos": 52,
+      "total_activations": 2620,
+      "born_total": 92,
+      "pairwise_cos_mean": 0.20743397775088016,
+      "pairwise_cos_std": 0.2541522962922448,
+      "pairwise_cos_min": 3.913022542257671e-06,
+      "pairwise_cos_max": 0.9996853395588555,
+      "effective_dim_PR": 9.302088371235442,
+      "pc1_var": 0.19393763607839126,
+      "pc2_var": 0.15090424531608682,
+      "keys": [
+        "p000000",
+        "p000001",
+        "p000002",
+        "p000003",
+        "p000004",
+        "p000005",
+        "p000006",
+        "p000007",
+        "p000008",
+        "p000009",
+        "p000010",
+        "p000011",
+        "p000012",
+        "p000013",
+        "p000014",
+        "p000015",
+        "p000016",
+        "p000017",
+        "p000018",
+        "p000019",
+        "p000020",
+        "p000021",
+        "p000022",
+        "p000023",
+        "p000024",
+        "p000025",
+        "p000026",
+        "p000027",
+        "p000028",
+        "p000029",
+        "p000030",
+        "p000031",
+        "p000032",
+        "p000033",
+        "p000034",
+        "p000035",
+        "p000036",
+        "p000037",
+        "p000038",
+        "p000039",
+        "p000040",
+        "p000041",
+        "p000042",
+        "p000043",
+        "p000044",
+        "p000045",
+        "p000046",
+        "p000047",
+        "p000048",
+        "p000049",
+        "p000050",
+        "p000051"
+      ],
+      "acts": [
+        155,
+        196,
+        22,
+        267,
+        100,
+        190,
+        43,
+        16,
+        1,
+        33,
+        1,
+        2,
+        1,
+        3,
+        5,
+        16,
+        4,
+        1,
+        15,
+        3,
+        128,
+        32,
+        3,
+        22,
+        62,
+        53,
+        100,
+        28,
+        130,
+        26,
+        212,
+        18,
+        11,
+        89,
+        132,
+        3,
+        2,
+        32,
+        2,
+        33,
+        13,
+        5,
+        1,
+        14,
+        9,
+        1,
+        23,
+        18,
+        32,
+        6,
+        3,
+        3
+      ]
+    },
+    "language": {
+      "total_phrases": 3720,
+      "utterances_logged": 3642,
+      "phonemic_tier": 2,
+      "imaginal_names_n": 47,
+      "heard_images_n": 24,
+      "shared_words_n": 13,
+      "lexical_adoptions_total": 19,
+      "shared_by_slot": {
+        "pred": 3,
+        "img": 5,
+        "obj": 5
+      },
+      "mean_purity": 0.779846153846154,
+      "median_n_heard": 6.0,
+      "adoptions_ordered": [
+        [
+          321023,
+          "obj",
+          "м-у-м-у-э-м",
+          "grass_block"
+        ],
+        [
+          327884,
+          "obj",
+          "м-м-э-м-мм",
+          "dirt"
+        ],
+        [
+          329412,
+          "pred",
+          "ша-кэ",
+          "social_calm"
+        ],
+        [
+          330015,
+          "obj",
+          "ва-му-ви",
+          "mud"
+        ],
+        [
+          330676,
+          "img",
+          "ми-зо",
+          "образ ip000003"
+        ],
+        [
+          332414,
+          "pred",
+          "зо-сэ",
+          "danger_context"
+        ],
+        [
+          341423,
+          "img",
+          "та-на",
+          "образ ip000021"
+        ],
+        [
+          343180,
+          "img",
+          "му-мо-ти",
+          "образ ip000020"
+        ],
+        [
+          343349,
+          "obj",
+          "м-у-мы-у-м",
+          "wooden_sword"
+        ],
+        [
+          344375,
+          "pred",
+          "фи-ти",
+          "food_context"
+        ],
+        [
+          345028,
+          "obj",
+          "рэ-тэ",
+          "mangrove_leaves"
+        ],
+        [
+          350202,
+          "img",
+          "эл-ро",
+          "образ ip000030"
+        ],
+        [
+          367012,
+          "img",
+          "та-ин-си",
+          "образ ip000048"
+        ]
+      ],
+      "slot3_rate_early": 0.0,
+      "slot3_rate_late": 0.6383855024711697,
+      "phrase_entropy_bits_early": 2.362354149386167,
+      "phrase_entropy_bits_late": 6.7890521113190285
+    },
+    "pain_events_n": 1102,
+    "bot_counts": {
+      "proto_syntax_uttered": 3642,
+      "proto_syntax_heard": 3737,
+      "peer_rescue_act": 154,
+      "nociception_pain_hit": 1103,
+      "peer_tend_wounds": 78,
+      "self_unstuck_escape": 666
+    },
+    "self_model": {
+      "tom_settled": 48174,
+      "tom_accurate": 28712,
+      "tom_acc": 0.5960061443932412,
+      "tom_brier": 0.5272,
+      "agency_counts": {
+        "self": 3976,
+        "other_peer": 4668,
+        "world": 2369
+      },
+      "agency_self_precision": 0.627,
+      "cf_regrets": 9335,
+      "cf_reliefs": 7072,
+      "cf_neutral": 10628,
+      "autobio_chapters_total": 672,
+      "autobio_recalls": 8726,
+      "nest": {
+        "anchor": {
+          "x": 6132,
+          "z": 6399
+        },
+        "blocks_contributed": 332,
+        "nights_sheltered": 76,
+        "is_raining": true,
+        "is_thundering": false,
+        "has_roof": true,
+        "wall_sides": 2,
+        "exposure_discomfort": 0.0,
+        "rains_sheltered": 1333,
+        "roof_blocks_built": 37
+      },
+      "shared_plans_total": 115,
+      "shared_plans_realized": 80,
+      "shared_plan_rate": 0.6956521739130435,
+      "sleep_rehearsals": 1138,
+      "brainstem_fly": {
+        "neurons": null,
+        "stereo_left_events": null,
+        "stereo_right_events": null,
+        "reflexes_triggered": null,
+        "saccades_triggered": null,
+        "mb_dopamine_updates": null,
+        "mb_valence": null,
+        "mb_intuition": null,
+        "mb_weights": null,
+        "cx_epg_hz": null,
+        "cx_compass_lock": null
+      }
+    }
+  },
+  "cross_agent": {
+    "total_plans_pooled": 2537,
+    "total_realized_pooled": 1881,
+    "pooled_realized_rate": 0.7414268821442649,
+    "tom_divergence_z": 85.16037893148078,
+    "tom_divergence_p": 0.0,
+    "shared_plans_pooled_ok": 203,
+    "shared_plans_pooled_total": 297,
+    "shared_plans_pooled_rate": 0.6835016835016835,
+    "solo_plans_pooled_rate": 0.7491071428571429,
+    "shared_vs_solo_or": 0.7232901377019247,
+    "shared_vs_solo_p": 0.016554110778534168
+  }
+}

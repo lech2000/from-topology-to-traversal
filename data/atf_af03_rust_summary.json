@@ -1,0 +1,171 @@
+{
+  "study_id": "ATF-AF-03",
+  "lock_timestamp_utc": "2026-11-27T14:23:38.157916+00:00",
+  "n_seeds": 20,
+  "h1": {
+    "predict_5step_hazard": {
+      "n": 13,
+      "mean_a": 1.0,
+      "mean_b": 0.6017152242654137,
+      "mean_diff": 0.3982847757345863,
+      "wilcoxon_p": 0.0001220703125,
+      "perm_p": 0.0005998800239952009,
+      "cliffs_delta": 1.0
+    },
+    "predict_1step_hazard": {
+      "n": 17,
+      "mean_a": 0.7311985720143735,
+      "mean_b": 0.5530193579372031,
+      "mean_diff": 0.17817921407717033,
+      "wilcoxon_p": 0.0021428476497407437,
+      "perm_p": 0.0009998000399920016,
+      "cliffs_delta": 0.6401384083044983
+    },
+    "verdict": "CONFIRMED"
+  },
+  "h2": {
+    "regime_table": {
+      "Full-3D-Veto": {
+        "goal_reached_rate": 0.95,
+        "total_hazards_hit": 0.0,
+        "head_bonks": 0.0,
+        "pit_falls": 0.0,
+        "wall_collisions": 0.0,
+        "steps_taken": 33.95,
+        "excavate_rescues": 0.4
+      },
+      "WriteOnly-3D-Recorder": {
+        "goal_reached_rate": 0.55,
+        "total_hazards_hit": 51.75,
+        "head_bonks": 0.85,
+        "pit_falls": 1.65,
+        "wall_collisions": 49.25,
+        "steps_taken": 67.25,
+        "excavate_rescues": 0.0
+      },
+      "Shuffled-3D-Veto": {
+        "goal_reached_rate": 0.75,
+        "total_hazards_hit": 35.05,
+        "head_bonks": 1.5,
+        "pit_falls": 2.55,
+        "wall_collisions": 31.0,
+        "steps_taken": 57.4,
+        "excavate_rescues": 0.0
+      }
+    },
+    "contrasts": {
+      "total_hazards_hit": {
+        "WriteOnly-3D-Recorder": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 51.75,
+          "mean_diff": -51.75,
+          "wilcoxon_p": 0.00014424076401774522,
+          "perm_p": 0.0001999600079984003,
+          "cliffs_delta": -0.85,
+          "perm_p_holm": 0.0003999200159968006
+        },
+        "Shuffled-3D-Veto": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 35.05,
+          "mean_diff": -35.05,
+          "wilcoxon_p": 6.560704342855513e-05,
+          "perm_p": 0.0001999600079984003,
+          "cliffs_delta": -0.95,
+          "perm_p_holm": 0.0003999200159968006
+        }
+      },
+      "head_bonks": {
+        "WriteOnly-3D-Recorder": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 0.85,
+          "mean_diff": -0.85,
+          "wilcoxon_p": 0.003452920632034995,
+          "perm_p": 0.0033993201359728054,
+          "cliffs_delta": -0.45,
+          "perm_p_holm": 0.0033993201359728054
+        },
+        "Shuffled-3D-Veto": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 1.5,
+          "mean_diff": -1.5,
+          "wilcoxon_p": 0.0004156054716904614,
+          "perm_p": 0.0001999600079984003,
+          "cliffs_delta": -0.7,
+          "perm_p_holm": 0.0003999200159968006
+        }
+      },
+      "pit_falls": {
+        "WriteOnly-3D-Recorder": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 1.65,
+          "mean_diff": -1.65,
+          "wilcoxon_p": 0.00040930020686620833,
+          "perm_p": 0.0003999200159968006,
+          "cliffs_delta": -0.7,
+          "perm_p_holm": 0.0003999200159968006
+        },
+        "Shuffled-3D-Veto": {
+          "n": 20,
+          "mean_a": 0.0,
+          "mean_b": 2.55,
+          "mean_diff": -2.55,
+          "wilcoxon_p": 0.00019072386738383632,
+          "perm_p": 0.0001999600079984003,
+          "cliffs_delta": -0.8,
+          "perm_p_holm": 0.0003999200159968006
+        }
+      },
+      "goal_reached": {
+        "WriteOnly-3D-Recorder": {
+          "n": 20,
+          "mean_a": 0.95,
+          "mean_b": 0.55,
+          "mean_diff": 0.4,
+          "wilcoxon_p": 0.0023388674905236283,
+          "perm_p": 0.003599280143971206,
+          "cliffs_delta": 0.4,
+          "perm_p_holm": 0.007198560287942412
+        },
+        "Shuffled-3D-Veto": {
+          "n": 20,
+          "mean_a": 0.95,
+          "mean_b": 0.75,
+          "mean_diff": 0.2,
+          "wilcoxon_p": 0.022750131948179198,
+          "perm_p": 0.06458708258348331,
+          "cliffs_delta": 0.2,
+          "perm_p_holm": 0.06458708258348331
+        }
+      }
+    },
+    "verdict": "CONFIRMED"
+  },
+  "h3": {
+    "full_veto_precision": 1.0,
+    "shuffled_veto_precision": 0.6010263291359333,
+    "vs_base_hazard": {
+      "n": 17,
+      "mean_a": 1.0,
+      "mean_b": 0.696249414126652,
+      "mean_diff": 0.3037505858733481,
+      "wilcoxon_p": 0.0007368904219375711,
+      "perm_p": 0.0001999600079984003,
+      "cliffs_delta": 0.7647058823529411
+    },
+    "vs_shuffled": {
+      "n": 17,
+      "mean_a": 1.0,
+      "mean_b": 0.6541486225128628,
+      "mean_diff": 0.3458513774871372,
+      "wilcoxon_p": 0.0003241926267307986,
+      "perm_p": 0.0001999600079984003,
+      "cliffs_delta": 0.8823529411764706
+    },
+    "verdict": "CONFIRMED"
+  }
+}

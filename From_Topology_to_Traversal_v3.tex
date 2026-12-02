@@ -1,0 +1,248 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  pdftitle={From Topology to Traversal (v3.0.0): Embodied Traversal, Anti-Epiphenomenalism, and the 6-Rung Self-Improvement Ladder in ATF},
+  pdfauthor={Sergey Lyakh, Edward Meyman}
+}
+
+\captionsetup{font=small,labelfont=bf}
+
+\title{\textbf{From Topology to Traversal: An Embodied Dyadic Testbed and 6-Rung Self-Improvement Ladder for the Abstract-Transport Framework (v3.0.0)}}
+
+\author{
+  Sergey Lyakh\textsuperscript{1} \and Edward Meyman\textsuperscript{1} \\[4pt]
+  \small\textsuperscript{1}Independent Research Collective --- Project Adam $\times$ Eva \\[2pt]
+  \small\textit{Empirical companion to DOI: \href{https://doi.org/10.5281/zenodo.20369331}{10.5281/zenodo.20369331}}
+}
+
+\date{November 28, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Abstract-Transport Framework (ATF; Lyakh \& Meyman, 2026, DOI: \texttt{10.5281/zenodo.20369331}) characterizes consciousness as \emph{traversal}---the metabolically constituted movement of abstract transport across an independent terrain---and advances three structural arguments: an epistemic asymmetry between performing and describing self-modeling dynamics, a dynamical argument that severing the causally active self-model destroys the topological closure of choice, and a formal argument predicting an internal/external descriptive asymmetry analogous to Husserlian noematic horizons. Here we present the v3.0.0 empirical companion in a persistent embodied dyadic testbed (\textbf{Adam} and \textbf{Eva}, twin 0\%-LLM architectures pairing a 166,700-neuron \emph{Drosophila} connectome brainstem with 11--18 stage active-inference cortical loops, a 512d imaginal prism, and a 16\,KB Rust 3D voxel sketchpad), spanning four cumulative empirical programs.
+
+\textbf{Study~1} audits $N = 2{,}537$ live planning cycles (7,492 dyadic utterances) over 12.6\,h in Minecraft 1.21.11, confirming 512d imaginal continuity ($\cos = 0.813$ vs.\ $0.663, p = 1.8\times 10^{-4}$ for Adam; $0.764$ vs.\ $0.662, p = 1.4\times 10^{-6}$ for Eva), strict pre-action informational asymmetry ($\Delta\mathrm{AUC} = +0.038, p = 0.0060$; $+0.046, p = 0.0005$), decentralized Naming Game convergence (24 shared words), and twin ontogenetic divergence (ToM: Eva 59.6\% vs.\ Adam 32.1\%). \textbf{Study~2} executes 20 frozen-code trials (88,000 steps), establishing a triple dissociation across self-model closure (\texttt{Zombie-NoClosure}), metabolic grounding (\texttt{No-MB}), and dyadic coupling (\texttt{Solo}). \textbf{Study~3} executes five SHA-256-preregistered studies (\texttt{ATF-AF-01}--\texttt{05}, $>528{,}000$ agent-steps + 60 Rust 3D episodes), proving causal depository necessity ($\mathrm{AUC}(\hat{p}): 0.618 \to 0.227$ under \texttt{WriteOnly-Recorder}, $p_{\mathrm{Holm}} = 0.0030$), 3D counterfactual hazard elimination ($51.75 \to 0.00, p_{\mathrm{Holm}} = 0.0004$), zero-shot cultural trap veto ($0.750$ precision, $p = 0.0016$), and pre-broadcast drift-diffusion accumulation ($\Delta\mathrm{AUC} = +0.0537$ at lag $k=1, p_{\mathrm{Holm}} = 0.0210$).
+
+\textbf{Study~4 (new in v3.0.0)} introduces and empirically tests a six-rung \textbf{Self-Improvement Ladder (S1--S6)} across six SHA-256-locked Common Random Numbers experiments (\texttt{ATF-SI-01} through \texttt{ATF-SI-05b}, $N=10$ paired seeds each) plus live production deployment (\texttt{adam-cloud-rs v0.4.0} and \texttt{Acto-Prism} survival-skill annealing). World-model scenario planning with macro-skill chunking (\texttt{ATF-SI-01}, \textsc{Confirmed} 3/3) cuts steps by $30.1\%$ ($p = 2.50\times 10^{-4}, d_z = -1.67$) and late beam expansions by $74.1\%$ ($p = 1.84\times 10^{-5}, d_z = -2.37$). Context-indexed episodic recall and asymmetric NREM/REM sleep (\texttt{ATF-SI-02}, \textsc{Part.\ Supp.}) accelerate return missions by $32.2\%$ ($p = 8.62\times 10^{-7}, d_z = -3.45$) and cut REM hazards $13.8\times$ via hazard guarding ($p = 1.92\times 10^{-3}$), while falsifying indiscriminate REM bloat---motivating a selective REM admission gate. Metacognitive surprisal gating (\texttt{ATF-SI-03}, \textsc{Part.\ Supp.}) achieves calibrated rolling $\mathrm{ECE} = 0.048$ ($p = 7.15\times 10^{-8}$), cuts post-drift hazards by $62.7\%$ ($p = 5.49\times 10^{-6}$), and reduces depth thrashing by $63.8\%$ via hysteresis ($p = 9.33\times 10^{-8}$). Counterfactual causal credit assignment (\texttt{ATF-SI-04}, \textsc{Part.\ Supp.}, 0 falsified) suppresses upstream catastrophic forgetting $27.5\times$ vs.\ global penalties (drift $0.014$ vs.\ $0.385, p = 9.42\times 10^{-6}$) and preserves $91.3\%$ unaffected retention ($p = 1.18\times 10^{-5}$). End-to-end pure-Rust longitudinal validation (\texttt{ATF-SI-05}, 16,440 ticks) caught a real coordinate-frame bug in cross-embodiment transfer ($y=0$ vs.\ $64$), kept locked untouched, and after fixing the bug a fresh preregistered replication (\texttt{ATF-SI-05b}, 16,456 ticks, \textsc{Confirmed} 3/3) achieved $-49.4\%$ longitudinal speedup ($p = 4.80\times 10^{-15}$), $-48.1\%$ vs.\ matched Cold Control ($p = 9.40\times 10^{-16}$), $0$ deaths, $0$ shared-filesystem violations, $\mathrm{ECE} = 0.040$, and $10/10$ zero-shot LEGO EV3 transfer at $171.4\,\mu\mathrm{s/step}$. Live deployment of \texttt{adam-cloud-rs v0.4.0} immediately unlocked $9/10$ Stage~14 causal edges, converged rolling $\mathrm{ECE} = 0.010$, and filtered $99.97\%$ of redundant REM combinations ($4$ admitted vs.\ $14{,}220$ gated out).
+\end{abstract}
+
+\noindent\textbf{Keywords:} Abstract-Transport Framework, artificial consciousness, self-improvement ladder, world model, macro-skills, episodic consolidation, surprisal gating, counterfactual credit assignment, anti-epiphenomenalism, embodied active inference, \emph{Drosophila} connectome, LEGO EV3 transfer.
+
+\section{Introduction: From Foundational ATF to Cumulative Self-Improvement}
+
+In \emph{The Topology of Consciousness: Transport, Terrain, and the Emergent Self-Model} \cite{lyakh2026atf}, the Abstract-Transport Framework (ATF) accepts Lerchner's (2026) \cite{lerchner2026} constraint that static symbolic computation cannot instantiate consciousness, while rejecting the assumption that abstraction must depend on an external interpreter. ATF proposes a tripartite process ontology: (1)~an independent \textbf{Terrain}, (2)~\textbf{Metabolically Constituted Transport} coupled to homeostatic gradients, and (3)~\textbf{Landscape Reshaping and an Emergent Self-Model}.
+
+Continuing v1.0.0 (Studies~1--2, predictions \textbf{P1--P4}) and v2.0.0 (Study~3, \textbf{P5: Active Depository \& Anticipatory Fork Causality}), this v3.0.0 release introduces \textbf{P6: Cumulative Self-Improvement Without Catastrophic Forgetting or Shared Memory} across six architectural rungs (\textbf{S1--S6}), validated through six SHA-256-locked preregistered experiments (\texttt{ATF-SI-01}--\texttt{ATF-SI-05b}) and live production deployment. Consistent with \cite{lyakh2026atf}, none of Studies~1--4 claims to solve the hard problem of subjective qualia; they establish strictly falsifiable structural, dynamical, and developmental invariants.
+
+\section{Architecture: Innate Substrate vs.\ Emergent Self-Improvement}
+
+Table~\ref{tab:arch} separates the engineered substrate of the 0\%-LLM Adam $\times$ Eva architecture from its measured emergent dynamics across all four studies. To protect proprietary runtime engineering while guaranteeing full scientific auditability, Section~\ref{sec:ip} documents the data and cryptographic lock availability policy.
+
+\begin{table}[h!]
+\centering
+\caption{Separation of innate architectural substrate and measured emergent dynamics (v3.0.0).}
+\label{tab:arch}
+\small
+\begin{tabular}{@{}p{2.9cm}p{5.8cm}p{6.2cm}@{}}
+\toprule
+\textbf{Layer} & \textbf{Innate Substrate (Engineered)} & \textbf{Emergent Dynamics (Measured)} \\
+\midrule
+Metabolic \& Subcortical Stem &
+Homeostasis (\texttt{HP}, \texttt{food}, \texttt{wetness}, nociception); 166,700-neuron \emph{Drosophila} connectome (32,768-neuron EV3 profile) &
+Learned odor-valence weights via 3-factor dopamine plasticity \cite{aso2016}; stereo avoidance/approach scaling; real-time $171.4\,\mu\mathrm{s/step}$ EV3 execution \\
+\addlinespace
+Imaginal Manifold, 3D Sketchpad \& World Model &
+512d cosine prism, 16\,KB Rust 3D voxel rollout, factorized transition model + bounded beam search + macro-skill compiler (S2) &
+Manifold continuity ($\cos = 0.813$), 3D hazard elimination ($51.75 \to 0.00$), $-74.1\%$ compute via emergent macro-skills ($5.50$ skills/seed) \\
+\addlinespace
+Episodic Sleep, Surprisal Gate \& Causal Credit &
+16D episodic trace index + asymmetric NREM/REM sleep (S3), rolling ECE + hysteresis depth gate (S4), $\arg\max_t$ surprisal credit + precondition split (S5) &
+$-32.2\%$ return speedup, $13.8\times$ REM safety, $\mathrm{ECE} = 0.048$ (live $0.010$), $99.97\%$ REM bloat filtering, $27.5\times$ less upstream forgetting \\
+\addlinespace
+Social \& Acto-Prism Terrain &
+Zero-shared-FS chat protocol (\texttt{[VETO]}, \texttt{[DEICTIC]}, \texttt{[SOS]}), Lyapunov Naming Game, Stage~12 \texttt{Acto-Prism} reflex annealing &
+Shared vocabulary (24 words), $0.750$ zero-shot cultural veto, twin divergence, cortical distillation of survival reflexes (\texttt{reflex\_anneal} $= 0.651$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Study 1: In-Vivo Longitudinal Ecological Run (Minecraft 1.21.11)}
+
+\textbf{Adam} (\texttt{run\_id=17}) and \textbf{Eva} (\texttt{run\_id=22}) ran continuously on a shared Minecraft 1.21.11 server across Full ($12.6$\,h, $N=2{,}537$), Frozen-Engine ($9.9$\,h, $N=2{,}161$), and Fully Frozen W2 ($5.6$\,h, $N=1{,}104$) windows. Pooled intention realization reached \textbf{74.1\%} (Adam: 75.0\%, Eva: 73.5\%); realized intentions preserved higher 512d continuity than failed ones (Adam: $0.813$ vs.\ $0.663, p=1.77\times 10^{-4}$; Eva: $0.764$ vs.\ $0.662, p=1.39\times 10^{-6}$). Pre-action internal horizon features outperformed external observables alone (Adam: $\Delta\mathrm{AUC} = +0.038, p=0.0060$; Eva: $+0.046, p=0.0005$). Across 7,492 utterances, the pair converged on 24 shared words, built 539 Nest blocks, and diverged ontogenetically (ToM accuracy: Eva 59.6\% vs.\ Adam 32.1\%, $z = 85.16$).
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig1_imaginal_transport.png}
+  \caption{\textbf{Study~1 --- Active Imaginal Transport and 512d Continuity.} Rolling self-model error, realization rates, and cosine continuity $\cos(\mathbf{v}_{\mathrm{before}}, \mathbf{v}_{\mathrm{after}})$ across 12.6\,h.}
+  \label{fig:transport}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig2_asymmetry_and_prism.png}
+  \caption{\textbf{Study~1 --- Formal Argument Test and Noematic Manifold.} Strict pre-action 5-fold CV ROC curves ($M_{\mathrm{ext}}$ vs.\ $M_{\mathrm{int}}$) and 2D PCA of 512d prototypes ($D_{\mathrm{eff}} \approx 9$).}
+  \label{fig:asymmetry}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig3_dyadic_language_and_landscape.png}
+  \caption{\textbf{Study~1 --- Emergent Linguistic and Physical Landscape Reshaping.}}
+  \label{fig:landscape}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig4_ontogenetic_divergence.png}
+  \caption{\textbf{Study~1 --- Ontogenetic Divergence Between Twin Architectures.}}
+  \label{fig:divergence}
+\end{figure}
+
+\section{Study 2: Controlled Frozen-Code Ablations (Triple Dissociation, P4)}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig5_phase2_ablations.png}
+  \caption{\textbf{Study~2 --- Triple Dissociation in Controlled Frozen-Code Ablations (88,000 agent-steps).}}
+  \label{fig:ablations}
+\end{figure}
+
+Across 20 deterministic trials (4 regimes $\times$ 5 seeds $\times$ 2 agents $\times$ 2,200 steps), Study~2 established a clean triple dissociation: \texttt{Zombie-NoClosure} collapsed goal realization ($97.6\% \to 38.2\%, p = 0.0079$) and shelter building ($125.8 \to 2.0$ blocks); \texttt{No-MB} preserved formal goal execution ($93.9\%$, n.s.) while severing rain sheltering ($65.5\% \to 11.0\%, p = 0.0079$) and increasing mortality $7\times$; \texttt{Solo} preserved survival while abolishing shared lexicon emergence ($14.6 \to 0.0$ words, $p = 0.0073$).
+
+\section{Study 3: Anti-Epiphenomenalism, Anticipatory Forks, and Cultural Veto (\texttt{ATF-AF-01}--\texttt{05})}
+
+Five SHA-256-locked preregistered studies tested whether the out-of-simulation depository acts as a passive epiphenomenal recorder (\texttt{WriteOnly-Recorder}) or a causally active fork selector (Table~\ref{tab:study3}; Figs.~\ref{fig:study3a}--\ref{fig:study3b}).
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig6_depository_and_3d_veto.png}
+  \caption{\textbf{Study~3 (\texttt{ATF-AF-01}--\texttt{03}) --- Anti-Epiphenomenalism and 3D Veto.}}
+  \label{fig:study3a}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig7_cultural_veto_and_accumulator.png}
+  \caption{\textbf{Study~3 (\texttt{ATF-AF-04}--\texttt{05}) --- Cultural Veto and Pre-Broadcast Accumulation.}}
+  \label{fig:study3b}
+\end{figure}
+
+\begin{table}[h!]
+\centering
+\caption{Summary of SHA-256-preregistered Study~3 experiments (\texttt{ATF-AF-01}--\texttt{ATF-AF-05}).}
+\label{tab:study3}
+\small
+\begin{tabular}{@{}p{2.2cm}p{3.0cm}p{5.5cm}p{3.8cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Scale / Substrate} & \textbf{Key Empirical Finding} & \textbf{Verdicts} \\
+\midrule
+\texttt{ATF-AF-01} & 10 CRN seeds, 192k steps & \texttt{WriteOnly} collapses $\mathrm{AUC}(\hat{p})$ ($0.618 \to 0.227, p_{\mathrm{Holm}}{=}0.0030$), Brier ($0.248 \to 0.292$). Naive override confounded by \texttt{kind}. & H1: \textsc{Part.\ Supp.}; H2--H4: \textsc{Confirmed} \\
+\addlinespace
+\texttt{ATF-AF-02} & 10 CRN seeds, 192k steps (trap flip) & Active depository cuts traps vs.\ \texttt{WriteOnly} ($36.9$ vs.\ $43.7, p_{\mathrm{Holm}}{=}0.0066$); Phase-B adaptation ($20.1$ vs.\ $24.9, p{=}0.0014$). Single-tick lag-$k{\ge}1$ failed Holm. & H1-v2: \textsc{Falsified}; H2--H4-v2: \textsc{Confirmed} \\
+\addlinespace
+\texttt{ATF-AF-03} & 20 CRN seeds, 60 Rust 3D episodes & 3D rollout predicts 5-step traps ($\mathrm{AUC}{=}1.000$); cuts hazards $51.75 \to 0.00$ ($p_{\mathrm{Holm}}{=}0.0004$), lifts reach $55\% \to 95\%$. & H1--H3-3D: \textsc{Confirmed} \\
+\addlinespace
+\texttt{ATF-AF-04} & 10 CRN seeds, 192k steps (dyadic) & In-world warnings achieve $0.750$ zero-shot veto precision ($p{=}0.0016$), cut traps ($46.8 \to 33.5, p_{\mathrm{Holm}}{=}0.0066$). & H1--H3-cult: \textsc{Confirmed} \\
+\addlinespace
+\texttt{ATF-AF-05} & 10 CRN seeds, 144k steps (accumulator) & Pre-broadcast drift accumulator ($\bar{d}=4.27$ ticks) restores lag $k=1,2$ lead ($\Delta\mathrm{AUC}{=}+0.0537, +0.0391$) and within-\texttt{kind} gain $+0.0647$ ($p{=}0.0006$). & H1--H3-acc: \textsc{Confirmed} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Study 4: The 6-Rung Self-Improvement Ladder (\texttt{S1--S6}, \texttt{ATF-SI-01}--\texttt{05b})}
+
+Studies~1--3 established that Adam's self-model and depository are causally active, yet open-ended self-improvement requires accumulating procedural competence, planning over multi-step scenarios, adapting under environmental drift, attributing causal blame without catastrophic forgetting, and transferring learned policies across physical bodies without shared memory. We therefore designed, preregistered (SHA-256-locked prior to test execution, pilot seeds strictly excluded), and integrated a six-rung ladder (\textbf{S1--S6}):
+
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Rung S1 (Rust Cortex Foundation):} Zero-shared-FS \texttt{[VETO:zone:x:y:z:r]} chat protocol, 3D hazard voxel stamping, and multi-step pre-broadcast evidence accumulator integrated directly into the Rust cortex.
+  \item \textbf{Rung S2 (\texttt{ATF-SI-01}, Seeds 701--710):} Factorized world model + deduplicated beam search + verified macro-skill chunking.
+  \item \textbf{Rung S3 (\texttt{ATF-SI-02}, Seeds 801--810):} 16D context-indexed episodic recall + asymmetric offline sleep (NREM reliability pruning $<0.60$ + hazard-guarded REM recombination).
+  \item \textbf{Rung S4 (\texttt{ATF-SI-03}, Seeds 901--910):} Metacognitive \texttt{SurprisalGate} with rolling 32-step ECE calibration, hysteresis-stabilized adaptive planning depth ($2 \leftrightarrow 5$), instant stale-skill interrupt, and selective REM composite admission ($\ge 15\%$ step savings, $\mathrm{ECE} \le 0.12$).
+  \item \textbf{Rung S5 (\texttt{ATF-SI-04}, Seeds 1001--1010):} Counterfactual $\arg\max_t \mathrm{surprisal}_t$ credit assignment updating Beta-Bernoulli beliefs solely on the blamed causal edge + precondition splitting to eliminate catastrophic forgetting.
+  \item \textbf{Rung S6 (\texttt{ATF-SI-05} \& \texttt{ATF-SI-05b}, Seeds 1101--1110 \& 1201--1210):} Pure-Rust (0\%-LLM) end-to-end longitudinal Stage~14 validation (\texttt{mine\_cobblestone} $\to$ \texttt{craft\_shield}) + cross-embodiment zero-shot transfer onto the 32,768-neuron LEGO EV3 body.
+\end{itemize}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig8_self_improvement_ladder_s2_s5.png}
+  \caption{\textbf{Study~4 (Rungs S2--S5: \texttt{ATF-SI-01}--\texttt{04}).} Paired CRN evaluations ($N=10$ seeds each) of world-model macro-skills (A), episodic index + hazard-guarded NREM/REM sleep (B), metacognitive surprisal gating + hysteresis (C), and counterfactual causal credit assignment vs.\ global/TD forgetting baselines (D).}
+  \label{fig:study4a}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig9_s6_longitudinal_and_ev3_transfer.png}
+  \caption{\textbf{Study~4 (Rung S6: \texttt{ATF-SI-05} vs.\ \texttt{ATF-SI-05b}) and Live v0.4.0 Production Audit.} (A)~Pure-Rust Stage~14 completion ticks drop $-49.4\%$ from Genesis (Cycle~1) to Persisted Cycle~2 ($p = 4.80\times 10^{-15}$) and $-48.1\%$ vs.\ matched Cold Control ($p = 9.40\times 10^{-16}$). (B)~Pre-lock bug catch ($0/10 \to 10/10$ LEGO EV3 transfer at $171.4\,\mu\mathrm{s/step}$) and live \texttt{adam-cloud-rs v0.4.0} deployment metrics.}
+  \label{fig:study4b}
+\end{figure}
+
+\begin{table}[h!]
+\centering
+\caption{Summary of SHA-256-preregistered Study~4 experiments (\texttt{ATF-SI-01} through \texttt{ATF-SI-05b}, $N=10$ CRN seeds each).}
+\label{tab:study4}
+\small
+\begin{tabular}{@{}p{2.0cm}p{2.3cm}p{6.2cm}p{4.0cm}@{}}
+\toprule
+\textbf{Study (Rung)} & \textbf{SHA-256 Lock} & \textbf{Key Empirical Finding} & \textbf{Preregistered Verdicts} \\
+\midrule
+\texttt{ATF-SI-01} (S2) & \texttt{be1da2e4418a...} & \texttt{Full-WM-Skills}: success $0.905$ (Early $0.84 \to$ Late $0.94$), steps $-30.1\%$ ($p{=}2.50\times 10^{-4}, d_z{=}-1.67$), late beam expansions $-74.1\%$ vs.\ \texttt{WM-NoSkills} ($p{=}1.84\times 10^{-5}, d_z{=}-2.37$), $5.50$ skills/seed. & \textsc{Confirmed} (3/3: H1--H3-SI) \\
+\addlinespace
+\texttt{ATF-SI-02} (S3) & \texttt{e03fb6de0d2f...} & Return steps $-32.2\%$ ($p{=}8.62\times 10^{-7}, d_z{=}-3.45$), $12.7\times$ fewer hazards vs.\ No-Replay; hazard-guarded REM cuts hazards $13.8\times$ vs.\ unguarded REM ($p{=}1.92\times 10^{-3}$). Indiscriminate REM bloated option scoring ($+0.025, p{=}0.296$). & \textsc{Part.\ Supp.} (H1 Part., H2 \textsc{Falsified}, H3 \textsc{Confirmed}) \\
+\addlinespace
+\texttt{ATF-SI-03} (S4) & \texttt{29d0d5653aa6...} & Rolling $\mathrm{ECE}=0.048$ vs.\ $0.114$ ($p{=}7.15\times 10^{-8}, d_z{=}-4.62$), post-drift hazards $-62.7\%$ ($p{=}5.49\times 10^{-6}$), hysteresis cuts depth thrashing $-63.8\%$ ($p{=}9.33\times 10^{-8}$). Instant invalidation outperformed blind $d=5$ deepening. & \textsc{Part.\ Supp.} (H1 Part., H2 \textsc{Confirmed}, H3 \textsc{Falsified}) \\
+\addlinespace
+\texttt{ATF-SI-04} (S5) & \texttt{0e6a9fdef3d4...} & Upstream belief drift $0.014$ vs.\ $0.385$ Global / $0.260$ TD ($27.5\times$ lower, $p \le 1.15\times 10^{-5}$); unaffected retention $0.913$ vs.\ $0.467$ Global ($d_z{=}2.51, p{=}1.18\times 10^{-5}$); broken mission $0.720$ vs.\ $0.000$ NoSplit ($p{=}4.27\times 10^{-6}$). & \textsc{Part.\ Supp.} (0 falsified; H1--H2 Part., H3 \textsc{Confirmed}) \\
+\addlinespace
+\texttt{ATF-SI-05} (S6 Orig.) & \texttt{ff2900289884...} & 16,440 Rust ticks: $-49.0\%$ speedup ($p{=}2.94\times 10^{-14}$), $0$ deaths, $0$ FS violations, $\mathrm{ECE}{=}0.040$. Caught real EV3 vertical frame bug ($y=0$ vs.\ $64 \to 0/10$ transfer); kept locked untouched. & \textsc{Part.\ Supp.} (H1--H2 \textsc{Confirmed}, H3 \textsc{Falsified}) \\
+\addlinespace
+\texttt{ATF-SI-05b} (S6 Repl.) & \texttt{a6494506edab...} & Fresh seeds 1201--1210 (16,456 Rust ticks) after EV3 frame fix: $-49.4\%$ vs.\ Genesis ($p{=}4.80\times 10^{-15}$), $-48.1\%$ vs.\ Cold Control ($p{=}9.40\times 10^{-16}$), $0$ deaths, $0$ FS violations, $\mathrm{ECE}{=}0.040$, $10/10$ EV3 transfer at $171.4\,\mu\mathrm{s/step}$. & \textsc{Confirmed} (3/3: H1--H3-S6) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Live Production Rollout and Reflex-to-Cortex Annealing (November 28, 2026)}
+Deploying the S1--S6 Rust runtime (\texttt{adam-cloud-rs v0.4.0}) onto the continuous twin canaries (preserving 100\% soul continuity at Adam step $15.14\mathrm{M}$ and Eva step $1.65\mathrm{M}$) immediately resolved a multi-day Stage~14 stall: both agents progressed from $0/10$ to $9/10$ discovered causal edges, accumulated a full 512-episode 16D index across 191--209 offline NREM/REM sleep cycles ($13$ consolidated skills), converged rolling $\mathrm{ECE}$ from $0.367 \to 0.010$, and verified the S4 selective REM gate in live operation ($4$ high-gain composites admitted vs.\ $14{,}220$ / $12{,}996$ low-gain combinations gated out---a $99.97\%$ bloat rejection rate). Concurrently, in the live ecological Minecraft runtime (\texttt{run17}), three newly engineered survival behaviors (aerial phantom canopy cover, shoreline rod-fishing, and breath-bounded underwater fish pursuit preserving water discomfort) were wired into Stage~12 \texttt{Acto-Prism} distillation (\texttt{OVERHEAD\_SHIELD\_COVER}, \texttt{SHORE\_FORAGE\_CAST}, \texttt{DIVE\_PURSUE\_PREY}) with per-operator scaffold annealing ($75\%$ cortical handover at $\mathrm{clarity} \ge 0.45$, preserving a $25\%$ spinal safety fuse) and automatic Stage~13 cultural imitation across twins.
+
+\section{Intellectual Property, Data Availability, and Verification}
+\label{sec:ip}
+
+This v3.0.0 Zenodo deposit is released under \textbf{CC BY-NC-ND 4.0} (non-commercial, no derivatives) to establish open scientific priority and full statistical verifiability without disclosing proprietary runtime source code or commercial know-how.
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+  \item \textbf{Included in \texttt{zenodo\_atf\_companion\_v3/}:} Complete manuscript (PDF + LaTeX), 9 publication figures (\texttt{fig1}--\texttt{fig9}), all Studies~1--4 summary and per-seed JSON datasets (\texttt{data/}), all six immutable Study~4 SHA-256 preregistration priority locks (\texttt{locks/atf\_si\_01\_lock.json}--\texttt{atf\_si\_05b\_lock.json}), standalone read-only statistical and SHA-256 integrity verification scripts (\texttt{verification/}), and full manifest (\texttt{SHA256SUMS.txt}).
+  \item \textbf{Excluded (Proprietary Know-How):} Production cognitive engine modules, live Minecraft/EV3 drivers, and Rust runtime crates (\texttt{adam-cloud-rs}) are retained privately by the authors and are available for independent academic reproducibility audits under mutual NDA upon reasonable request. Cryptographic SHA-256 locks verify timestamped implementation integrity prior to test-seed execution without exposing source code.
+  \item \textbf{Continuous Live Observation Streams:} Real-time behavioral and cognitive telemetry streams of the persistent Adam $\times$ Eva embodied testbed are publicly observable at \url{https://kick.com/sergeylech} and \url{https://www.twitch.tv/sergeylech}.
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{lyakh2026atf}
+Lyakh, S., \& Meyman, E. (2026). \emph{The Topology of Consciousness: Transport, Terrain, and the Emergent Self-Model}. Zenodo. \url{https://doi.org/10.5281/zenodo.20369331}.
+
+\bibitem{lerchner2026}
+Lerchner, A. (2026). The Abstraction Fallacy: Why Static Symbolic Computation Cannot Instantiate Consciousness. (Target critique addressed in \cite{lyakh2026atf}.)
+
+\bibitem{aso2016}
+Aso, Y., \& Rubin, G.~M. (2016). Dopaminergic neurons write and update memories with cell-type-specific rules. \emph{eLife}, 5, e16135.
+
+\bibitem{corpus11}
+Project Adam $\times$ Eva Experimental Ledger (2026). Corpus~11 (\texttt{kb-forge}), Documents \#26684--\#26770, \#27494--\#27580 (Studies \texttt{ATF-AF-01}--\texttt{05}, \texttt{ATF-SI-01}--\texttt{05b}, Live v0.4.0 Rollout, and Acto-Prism Survival Annealing).
+\end{thebibliography}
+
+\end{document}

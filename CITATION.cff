@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "From Topology to Traversal: An Embodied Dyadic Testbed and 6-Rung Self-Improvement Ladder for the Abstract-Transport Framework"
+message: "If you use this empirical companion paper, datasets, or preregistered study locks, please cite both this work and the foundational ATF paper (DOI: 10.5281/zenodo.20369331)."
+type: dataset
+version: "3.0.0"
+date-released: "2026-11-28"
+license: CC-BY-NC-ND-4.0
+authors:
+  - family-names: Lyakh
+    given-names: Sergey
+  - family-names: Meyman
+    given-names: Edward
+references:
+  - type: article
+    title: "The Topology of Consciousness: Transport, Terrain, and the Emergent Self-Model"
+    authors:
+      - family-names: Lyakh
+        given-names: Sergey
+      - family-names: Meyman
+        given-names: Edward
+    year: 2026
+    doi: "10.5281/zenodo.20369331"
+    url: "https://zenodo.org/records/20369331"

@@ -1,0 +1,11 @@
+{
+  "experiment_id": "ATF-SI-04",
+  "created_utc": "2026-11-27T17:23:55.847812+00:00",
+  "bundle_sha256": "0e6a9fdef3d49d373a662913e86ecd4116b865fc0d6988327dd61087f500ec6b",
+  "files": {
+    "PREREGISTRATION.md": "fe58ff828fe8c2a3cbaa29918be1191e2b969e604071d7a718439d94cd89a654",
+    "prereg_manifest.json": "b234ec0e2f2fe53762a429def7d6bd06ac49906b7b466ce03480fcaf5693e18d",
+    "causal_credit_bench.py": "672886a48435930d1a6c50ed37705cff2874c257ec8ba4547c189aafdb4bd540",
+    "analyze_causal_credit.py": "d374728ac0c45bd6306e935b95fa48c60eacd25675326694de8ef933a34a2c2d"
+  }
+}

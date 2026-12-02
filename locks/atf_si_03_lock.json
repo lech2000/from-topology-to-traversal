@@ -1,0 +1,11 @@
+{
+  "experiment_id": "ATF-SI-03",
+  "created_utc": "2026-11-27T17:01:43.905040+00:00",
+  "bundle_sha256": "29d0d5653aa66a27121552c33801427850f0ce930346a6b02239d82757493930",
+  "files": {
+    "PREREGISTRATION.md": "86bbfb22404dd21f154da579323dd8417a708bcc1e5ac7827c915bd9840115b1",
+    "prereg_manifest.json": "89fac95a372af137de123cc676b422322f3dfb5730f6b22bdb10bcf077d31dff",
+    "surprisal_gate_bench.py": "d4db325b739697d912f8c7025dedf1eab470eebc47f11164cab030bd82961fa9",
+    "analyze_surprisal_gate.py": "ae3726949615f2694e1a1540f61eb8a574f594355ebbfd47e4e20477b7acde00"
+  }
+}

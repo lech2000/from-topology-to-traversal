@@ -1,0 +1,41 @@
+{
+  "title": "From Topology to Traversal: An Embodied Dyadic Testbed and 6-Rung Self-Improvement Ladder for the Abstract-Transport Framework (v3.0.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-11-28",
+  "creators": [
+    { "name": "Lyakh, Sergey" },
+    { "name": "Meyman, Edward" }
+  ],
+  "description": "Expanded v3.0.0 IP-protected empirical companion study and verification package continuing 'The Topology of Consciousness: Transport, Terrain, and the Emergent Self-Model' (DOI: 10.5281/zenodo.20369331). Covers Studies 1-3 (N=2,537 live Minecraft cycles; 88,000-step triple dissociation; SHA-256 preregistered ATF-AF-01..05 anti-epiphenomenalism & anticipatory forks) plus Study 4: a complete 6-rung Self-Improvement Ladder (S1-S6) validated across six SHA-256-locked CRN studies (ATF-SI-01..05b) and live production deployment (adam-cloud-rs v0.4.0, 0% LLM). Key Study 4 results: world-model macro-skills cut steps -30.1% and late search compute -74.1% (ATF-SI-01 CONFIRMED 3/3); episodic index + hazard-guarded NREM/REM sleep cut return steps -32.2% and REM hazards 13.8x (ATF-SI-02); metacognitive surprisal gating achieves ECE=0.048 and cuts post-drift hazards -62.7% and depth thrashing -63.8% (ATF-SI-03); counterfactual credit assignment reduces upstream catastrophic forgetting 27.5x vs global penalties (ATF-SI-04); pure-Rust longitudinal validation + zero-shot LEGO EV3 transfer achieves -49.4% speedup vs Genesis, -48.1% vs Cold Control, 0 deaths, 0 shared-FS violations, ECE=0.040, and 10/10 EV3 transfer at 171.4 us/step (ATF-SI-05b CONFIRMED 3/3). Contains manuscript (PDF+LaTeX), 9 figures, JSON datasets, immutable SHA-256 locks, and read-only verification scripts under CC BY-NC-ND 4.0 (no proprietary production source code exposed). Continuous live behavioral and telemetry streams of the persistent Adam x Eva testbed are publicly observable at https://kick.com/sergeylech and https://www.twitch.tv/sergeylech.",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "language": "eng",
+  "keywords": [
+    "Abstract-Transport Framework",
+    "artificial consciousness",
+    "self-improvement ladder",
+    "embodied active inference",
+    "world model",
+    "macro-skills",
+    "episodic consolidation",
+    "surprisal gating",
+    "counterfactual credit assignment",
+    "anti-epiphenomenalism",
+    "Drosophila connectome",
+    "LEGO EV3 sim-to-real transfer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20369331",
+      "relation": "continues",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.20369331",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "version": "3.0.0"
+}

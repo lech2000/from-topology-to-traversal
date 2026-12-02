@@ -1,0 +1,66 @@
+{
+  "experiment_id": "ATF-SI-05b",
+  "overall_verdict": "CONFIRMED",
+  "n_seeds": 10,
+  "total_ticks_all_seeds": 16456,
+  "zero_shared_fs_violations_total": 0,
+  "total_deaths": 0,
+  "means": {
+    "cycle1_ticks": 663.2,
+    "cycle2_persisted_ticks": 335.7,
+    "cycle2_cold_ticks": 646.7,
+    "speedup_vs_cycle1_pct": 49.3797763096427,
+    "speedup_vs_cold_pct": 48.092008748615875,
+    "cycle1_hazards": 0.0,
+    "cycle2_hazards": 0.0,
+    "cycle2_ece": 0.040312506000000005,
+    "ev3_transfer_rate": 1.0,
+    "ev3_step_us": 171.3542
+  },
+  "hypotheses": {
+    "H1-S6": {
+      "verdict": "CONFIRMED",
+      "vs_cycle1": {
+        "mean_a": 335.7,
+        "mean_b": 663.2,
+        "mean_diff": -327.5,
+        "sd_diff": 11.118053386771946,
+        "t_stat": -93.14993350700553,
+        "p_value": 4.80126879376858e-15,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -29.45659537753735
+      },
+      "vs_cold": {
+        "mean_a": 335.7,
+        "mean_b": 646.7,
+        "mean_diff": -311.0,
+        "sd_diff": 8.806563209081938,
+        "t_stat": -111.67447833658258,
+        "p_value": 9.396665123551584e-16,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -35.31457080547327
+      }
+    },
+    "H2-S6": {
+      "verdict": "CONFIRMED",
+      "haz_test": {
+        "mean_a": 0.0,
+        "mean_b": 0.0,
+        "mean_diff": 0.0,
+        "sd_diff": 0.0,
+        "t_stat": 0.0,
+        "p_value": 1.0,
+        "wilcoxon_p": 1.0,
+        "cohen_dz": 0.0
+      },
+      "deaths": 0,
+      "fs_viol": 0,
+      "ece": 0.040312506000000005
+    },
+    "H3-S6": {
+      "verdict": "CONFIRMED",
+      "ev3_rate": 1.0,
+      "ev3_step_us": 171.3542
+    }
+  }
+}

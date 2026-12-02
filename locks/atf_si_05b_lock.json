@@ -1,0 +1,12 @@
+{
+  "experiment_id": "ATF-SI-05b",
+  "created_utc": "2026-11-27T18:00:42.837000+00:00",
+  "bundle_sha256": "a6494506edab1b4436f8931e2c5dd886c42dc8e7a8ca034867d7d6d0ff3a65cf",
+  "files": {
+    "PREREGISTRATION.md": "a4d3e5e448b5649d0d3f4993c5e50478d6becb3d8a55a6d7774371024bbcabf8",
+    "prereg_manifest.json": "58af647513d2aedb642efd266cafa8d5e347f11c654cf9475f8857131f265210",
+    "analyze_longitudinal_s6b.py": "d660352c2e77e4a9d976e5590b08ebdcd91fc1e830070b9652d8c3cbe2b57472",
+    "adam-agent/src/s6_validation.rs": "d0516dcbbed9de11aad2996f9bf536f12b286c3e368635506f9619674f825458",
+    "adam-lego/src/lib.rs": "509d34dd217fbc282bc61a3f8689afdfc40d4cf1fb9bcc996ad19ea66302d577"
+  }
+}

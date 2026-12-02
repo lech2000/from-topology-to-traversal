@@ -1,0 +1,11 @@
+{
+  "experiment_id": "ATF-SI-01",
+  "created_utc": "2026-11-27T15:36:24.072737+00:00",
+  "bundle_sha256": "be1da2e4418a30251c61ec12309475c61e6d18ff0e4d5fbed49b698bc0b5fa25",
+  "files": {
+    "PREREGISTRATION.md": "98dc0999a5f242fab72fc12c885553aba2c48d0c3ee17399943757c3ff5c1b05",
+    "prereg_manifest.json": "5a14900b07d903c93878ab5822ddb2af3fb68336916f1e61c221d164b809d23f",
+    "world_model_skills.py": "6deba0df38cbe55a3f9260bc82e5bc4a6ac14dc2e784454cd46a8d8f236fcb3a",
+    "analyze_self_improvement.py": "186b041ac96b6fdd9c460e6e5067ea009e9202b9e9f491b4555cf51187785e3e"
+  }
+}

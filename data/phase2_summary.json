@@ -1,0 +1,648 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "steps_per_agent": 2200,
+  "regimes": [
+    "ATF-Full",
+    "Abl-1: Zombie",
+    "Abl-2: No-MB",
+    "Abl-3: Solo"
+  ],
+  "aggregate": {
+    "ATF-Full": {
+      "realized_rate": {
+        "mean": 0.9758306373770613,
+        "sd": 0.019342322224269137,
+        "mw_p_vs_full": 1.0
+      },
+      "mean_pred_error": {
+        "mean": 0.08814303375906588,
+        "sd": 0.007062278334244412,
+        "mw_p_vs_full": 1.0
+      },
+      "mean_hp": {
+        "mean": 18.489231818181835,
+        "sd": 0.7891665584810192,
+        "mw_p_vs_full": 1.0
+      },
+      "deaths": {
+        "mean": 0.4,
+        "sd": 0.5477225575051662,
+        "mw_p_vs_full": 1.0
+      },
+      "crisis_rate": {
+        "mean": 0.01940909090909091,
+        "sd": 0.020802346100999885,
+        "mw_p_vs_full": 1.0
+      },
+      "rain_shelter_rate": {
+        "mean": 0.6546666666666667,
+        "sd": 0.059031012983237575,
+        "mw_p_vs_full": 1.0
+      },
+      "nest_blocks": {
+        "mean": 125.8,
+        "sd": 20.42547429069886,
+        "mw_p_vs_full": 1.0
+      },
+      "roof_blocks": {
+        "mean": 24.0,
+        "sd": 0.0,
+        "mw_p_vs_full": 1.0
+      },
+      "shared_words": {
+        "mean": 14.6,
+        "sd": 1.6733200530681511,
+        "mw_p_vs_full": 1.0
+      },
+      "loop_ratio": {
+        "mean": 0.8164090909090909,
+        "sd": 0.015371938316403232,
+        "mw_p_vs_full": 1.0
+      },
+      "pre_delta_auc": {
+        "mean": 0.035648413251434086,
+        "sd": 0.07953402426567557,
+        "mw_p_vs_full": 1.0
+      }
+    },
+    "Abl-1: Zombie": {
+      "realized_rate": {
+        "mean": 0.3820118278381385,
+        "sd": 0.04970854765028101,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "mean_pred_error": {
+        "mean": 0.3341598403869191,
+        "sd": 0.009978895209272995,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "mean_hp": {
+        "mean": 12.133013636363648,
+        "sd": 0.6796600012913926,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "deaths": {
+        "mean": 9.2,
+        "sd": 1.7888543819998317,
+        "mw_p_vs_full": 0.009937010229233118
+      },
+      "crisis_rate": {
+        "mean": 0.3095909090909091,
+        "sd": 0.05683895074958765,
+        "mw_p_vs_full": 0.0119252335930176
+      },
+      "rain_shelter_rate": {
+        "mean": 0.13177777777777777,
+        "sd": 0.06790448084271405,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "nest_blocks": {
+        "mean": 2.0,
+        "sd": 1.4142135623730951,
+        "mw_p_vs_full": 0.010909498364269283
+      },
+      "roof_blocks": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "mw_p_vs_full": 0.003976751709788651
+      },
+      "shared_words": {
+        "mean": 7.0,
+        "sd": 4.527692569068709,
+        "mw_p_vs_full": 0.015650539882205012
+      },
+      "loop_ratio": {
+        "mean": 0.8098181818181818,
+        "sd": 0.003444512944015082,
+        "mw_p_vs_full": 0.7532980334628383
+      },
+      "pre_delta_auc": {
+        "mean": -0.006064337715908264,
+        "sd": 0.009627588541132057,
+        "mw_p_vs_full": 0.2222222222222222
+      }
+    },
+    "Abl-2: No-MB": {
+      "realized_rate": {
+        "mean": 0.9387582020089251,
+        "sd": 0.036521811170025856,
+        "mw_p_vs_full": 0.09523809523809523
+      },
+      "mean_pred_error": {
+        "mean": 0.11532748551913892,
+        "sd": 0.025690804418017712,
+        "mw_p_vs_full": 0.09523809523809523
+      },
+      "mean_hp": {
+        "mean": 15.44829999999997,
+        "sd": 1.3003638658964913,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "deaths": {
+        "mean": 2.8,
+        "sd": 1.9235384061671346,
+        "mw_p_vs_full": 0.06607531108982745
+      },
+      "crisis_rate": {
+        "mean": 0.09409090909090909,
+        "sd": 0.07196690584699389,
+        "mw_p_vs_full": 0.059327060946523506
+      },
+      "rain_shelter_rate": {
+        "mean": 0.10999999999999999,
+        "sd": 0.0672348472992839,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "nest_blocks": {
+        "mean": 90.4,
+        "sd": 18.474306482247176,
+        "mw_p_vs_full": 0.015650539882205012
+      },
+      "roof_blocks": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "mw_p_vs_full": 0.003976751709788651
+      },
+      "shared_words": {
+        "mean": 18.4,
+        "sd": 2.5099800796022267,
+        "mw_p_vs_full": 0.019624414976639706
+      },
+      "loop_ratio": {
+        "mean": 0.7805454545454544,
+        "sd": 0.01620472076916515,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "pre_delta_auc": {
+        "mean": 0.0019942002836739635,
+        "sd": 0.010735455548322169,
+        "mw_p_vs_full": 0.8412698412698413
+      }
+    },
+    "Abl-3: Solo": {
+      "realized_rate": {
+        "mean": 0.9177592967158186,
+        "sd": 0.06447942608235764,
+        "mw_p_vs_full": 0.05555555555555555
+      },
+      "mean_pred_error": {
+        "mean": 0.12468721534321534,
+        "sd": 0.0255353333208202,
+        "mw_p_vs_full": 0.007936507936507936
+      },
+      "mean_hp": {
+        "mean": 16.69457727272728,
+        "sd": 1.5826984285561798,
+        "mw_p_vs_full": 0.05555555555555555
+      },
+      "deaths": {
+        "mean": 0.6,
+        "sd": 0.5477225575051662,
+        "mw_p_vs_full": 0.6312273930324451
+      },
+      "crisis_rate": {
+        "mean": 0.05186363636363637,
+        "sd": 0.05417926321004625,
+        "mw_p_vs_full": 0.2948019919337048
+      },
+      "rain_shelter_rate": {
+        "mean": 0.5509999999999999,
+        "sd": 0.1370193056596653,
+        "mw_p_vs_full": 0.42063492063492064
+      },
+      "nest_blocks": {
+        "mean": 75.4,
+        "sd": 23.028243528328424,
+        "mw_p_vs_full": 0.011667312343319386
+      },
+      "roof_blocks": {
+        "mean": 24.0,
+        "sd": 0.0,
+        "mw_p_vs_full": 1.0
+      },
+      "shared_words": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "mw_p_vs_full": 0.007290358091535638
+      },
+      "loop_ratio": {
+        "mean": 0.7911818181818182,
+        "sd": 0.011000328695314424,
+        "mw_p_vs_full": 0.027802962434649296
+      },
+      "pre_delta_auc": {
+        "mean": -0.01365796821334,
+        "sd": 0.023662330384667814,
+        "mw_p_vs_full": 0.2222222222222222
+      }
+    }
+  },
+  "trials": [
+    {
+      "regime": "ATF-Full",
+      "seed": 101,
+      "n_plans": 196,
+      "realized_rate": 0.9591836734693877,
+      "mean_pred_error": 0.09326530612244899,
+      "mean_hp": 17.62665909090916,
+      "deaths": 1,
+      "crisis_rate": 0.03409090909090909,
+      "rain_shelter_rate": 0.6561111111111111,
+      "nest_blocks": 118,
+      "roof_blocks": 24,
+      "shared_words": 16,
+      "loop_ratio": 0.8059090909090909,
+      "visited_cells": 212,
+      "cos_continuity_gap": 0.0476870319616598,
+      "pre_ext_auc": 0.8287898936170213,
+      "pre_int_auc": 0.8191489361702128,
+      "pre_delta_auc": -0.009640957446808485
+    },
+    {
+      "regime": "ATF-Full",
+      "seed": 102,
+      "n_plans": 186,
+      "realized_rate": 0.9946236559139785,
+      "mean_pred_error": 0.08712365591397848,
+      "mean_hp": 19.218818181818186,
+      "deaths": 0,
+      "crisis_rate": 0.0,
+      "rain_shelter_rate": 0.6605555555555556,
+      "nest_blocks": 118,
+      "roof_blocks": 24,
+      "shared_words": 14,
+      "loop_ratio": 0.8138636363636363,
+      "visited_cells": 169,
+      "cos_continuity_gap": 0.06572391495134355,
+      "pre_ext_auc": 0.005405405405405406,
+      "pre_int_auc": 0.0,
+      "pre_delta_auc": -0.005405405405405406
+    },
+    {
+      "regime": "ATF-Full",
+      "seed": 103,
+      "n_plans": 206,
+      "realized_rate": 0.9757281553398058,
+      "mean_pred_error": 0.09469417475728155,
+      "mean_hp": 17.869590909090892,
+      "deaths": 0,
+      "crisis_rate": 0.016136363636363636,
+      "rain_shelter_rate": 0.6366666666666667,
+      "nest_blocks": 119,
+      "roof_blocks": 24,
+      "shared_words": 15,
+      "loop_ratio": 0.8104545454545454,
+      "visited_cells": 198,
+      "cos_continuity_gap": 0.05829986159694722,
+      "pre_ext_auc": 0.9472636815920398,
+      "pre_int_auc": 0.9492537313432836,
+      "pre_delta_auc": 0.0019900497512438386
+    },
+    {
+      "regime": "ATF-Full",
+      "seed": 104,
+      "n_plans": 174,
+      "realized_rate": 0.9540229885057471,
+      "mean_pred_error": 0.08883908045977013,
+      "mean_hp": 18.342272727272746,
+      "deaths": 1,
+      "crisis_rate": 0.04681818181818182,
+      "rain_shelter_rate": 0.5777777777777777,
+      "nest_blocks": 112,
+      "roof_blocks": 24,
+      "shared_words": 16,
+      "loop_ratio": 0.8084090909090909,
+      "visited_cells": 185,
+      "cos_continuity_gap": -0.037478772562392404,
+      "pre_ext_auc": 0.9766566265060241,
+      "pre_int_auc": 0.9909638554216867,
+      "pre_delta_auc": 0.014307228915662606
+    },
+    {
+      "regime": "ATF-Full",
+      "seed": 105,
+      "n_plans": 227,
+      "realized_rate": 0.9955947136563876,
+      "mean_pred_error": 0.07679295154185022,
+      "mean_hp": 19.3888181818182,
+      "deaths": 0,
+      "crisis_rate": 0.0,
+      "rain_shelter_rate": 0.7422222222222222,
+      "nest_blocks": 162,
+      "roof_blocks": 24,
+      "shared_words": 12,
+      "loop_ratio": 0.8434090909090909,
+      "visited_cells": 181,
+      "cos_continuity_gap": -0.045849196620100785,
+      "pre_ext_auc": 0.017699115044247787,
+      "pre_int_auc": 0.19469026548672566,
+      "pre_delta_auc": 0.17699115044247787
+    },
+    {
+      "regime": "Abl-1: Zombie",
+      "seed": 101,
+      "n_plans": 87,
+      "realized_rate": 0.3793103448275862,
+      "mean_pred_error": 0.3464712643678161,
+      "mean_hp": 11.901636363636294,
+      "deaths": 12,
+      "crisis_rate": 0.34613636363636363,
+      "rain_shelter_rate": 0.19444444444444445,
+      "nest_blocks": 4,
+      "roof_blocks": 0,
+      "shared_words": 3,
+      "loop_ratio": 0.8072727272727273,
+      "visited_cells": 435,
+      "cos_continuity_gap": 0.02045589292739247,
+      "pre_ext_auc": 0.6874298540965208,
+      "pre_int_auc": 0.6762065095398428,
+      "pre_delta_auc": -0.01122334455667795
+    },
+    {
+      "regime": "Abl-1: Zombie",
+      "seed": 102,
+      "n_plans": 85,
+      "realized_rate": 0.36470588235294116,
+      "mean_pred_error": 0.32149411764705876,
+      "mean_hp": 12.137909090909025,
+      "deaths": 10,
+      "crisis_rate": 0.29363636363636364,
+      "rain_shelter_rate": 0.19611111111111112,
+      "nest_blocks": 1,
+      "roof_blocks": 0,
+      "shared_words": 11,
+      "loop_ratio": 0.8061363636363637,
+      "visited_cells": 375,
+      "cos_continuity_gap": 0.02138150587036336,
+      "pre_ext_auc": 0.8446833930704899,
+      "pre_int_auc": 0.8345280764635603,
+      "pre_delta_auc": -0.010155316606929587
+    },
+    {
+      "regime": "Abl-1: Zombie",
+      "seed": 103,
+      "n_plans": 85,
+      "realized_rate": 0.4235294117647059,
+      "mean_pred_error": 0.33375294117647064,
+      "mean_hp": 11.221181818181854,
+      "deaths": 8,
+      "crisis_rate": 0.3513636363636364,
+      "rain_shelter_rate": 0.07888888888888888,
+      "nest_blocks": 3,
+      "roof_blocks": 0,
+      "shared_words": 7,
+      "loop_ratio": 0.8102272727272727,
+      "visited_cells": 437,
+      "cos_continuity_gap": 0.031469765676414574,
+      "pre_ext_auc": 0.5572562358276644,
+      "pre_int_auc": 0.5402494331065759,
+      "pre_delta_auc": -0.017006802721088454
+    },
+    {
+      "regime": "Abl-1: Zombie",
+      "seed": 104,
+      "n_plans": 97,
+      "realized_rate": 0.4329896907216495,
+      "mean_pred_error": 0.3410927835051547,
+      "mean_hp": 13.098954545454644,
+      "deaths": 8,
+      "crisis_rate": 0.21659090909090908,
+      "rain_shelter_rate": 0.1438888888888889,
+      "nest_blocks": 1,
+      "roof_blocks": 0,
+      "shared_words": 2,
+      "loop_ratio": 0.815,
+      "visited_cells": 381,
+      "cos_continuity_gap": 0.029569937074909958,
+      "pre_ext_auc": 0.7989177489177489,
+      "pre_int_auc": 0.8043290043290043,
+      "pre_delta_auc": 0.005411255411255422
+    },
+    {
+      "regime": "Abl-1: Zombie",
+      "seed": 105,
+      "n_plans": 84,
+      "realized_rate": 0.30952380952380953,
+      "mean_pred_error": 0.32798809523809525,
+      "mean_hp": 12.30538636363642,
+      "deaths": 8,
+      "crisis_rate": 0.3402272727272727,
+      "rain_shelter_rate": 0.04555555555555556,
+      "nest_blocks": 1,
+      "roof_blocks": 0,
+      "shared_words": 12,
+      "loop_ratio": 0.8104545454545454,
+      "visited_cells": 394,
+      "cos_continuity_gap": -0.03335639330174167,
+      "pre_ext_auc": 0.7221485411140584,
+      "pre_int_auc": 0.7248010610079576,
+      "pre_delta_auc": 0.0026525198938992522
+    },
+    {
+      "regime": "Abl-2: No-MB",
+      "seed": 101,
+      "n_plans": 160,
+      "realized_rate": 0.925,
+      "mean_pred_error": 0.11444375,
+      "mean_hp": 14.965181818181819,
+      "deaths": 3,
+      "crisis_rate": 0.15363636363636363,
+      "rain_shelter_rate": 0.16333333333333333,
+      "nest_blocks": 91,
+      "roof_blocks": 0,
+      "shared_words": 22,
+      "loop_ratio": 0.7725,
+      "visited_cells": 245,
+      "cos_continuity_gap": 0.04691833423605207,
+      "pre_ext_auc": 0.7759009009009009,
+      "pre_int_auc": 0.7865990990990991,
+      "pre_delta_auc": 0.010698198198198172
+    },
+    {
+      "regime": "Abl-2: No-MB",
+      "seed": 102,
+      "n_plans": 165,
+      "realized_rate": 0.9878787878787879,
+      "mean_pred_error": 0.08588484848484848,
+      "mean_hp": 17.280136363636295,
+      "deaths": 0,
+      "crisis_rate": 0.006363636363636364,
+      "rain_shelter_rate": 0.19666666666666666,
+      "nest_blocks": 92,
+      "roof_blocks": 0,
+      "shared_words": 17,
+      "loop_ratio": 0.7861363636363636,
+      "visited_cells": 237,
+      "cos_continuity_gap": 0.16400048809954948,
+      "pre_ext_auc": 0.04294478527607362,
+      "pre_int_auc": 0.04294478527607362,
+      "pre_delta_auc": 0.0
+    },
+    {
+      "regime": "Abl-2: No-MB",
+      "seed": 103,
+      "n_plans": 167,
+      "realized_rate": 0.9580838323353293,
+      "mean_pred_error": 0.10550299401197605,
+      "mean_hp": 15.898181818181772,
+      "deaths": 4,
+      "crisis_rate": 0.05227272727272727,
+      "rain_shelter_rate": 0.05611111111111111,
+      "nest_blocks": 96,
+      "roof_blocks": 0,
+      "shared_words": 17,
+      "loop_ratio": 0.7818181818181819,
+      "visited_cells": 275,
+      "cos_continuity_gap": 0.12169417528917015,
+      "pre_ext_auc": 0.9392857142857143,
+      "pre_int_auc": 0.9285714285714286,
+      "pre_delta_auc": -0.010714285714285676
+    },
+    {
+      "regime": "Abl-2: No-MB",
+      "seed": 104,
+      "n_plans": 128,
+      "realized_rate": 0.890625,
+      "mean_pred_error": 0.1562578125,
+      "mean_hp": 13.725931818181817,
+      "deaths": 5,
+      "crisis_rate": 0.18045454545454545,
+      "rain_shelter_rate": 0.09055555555555556,
+      "nest_blocks": 61,
+      "roof_blocks": 0,
+      "shared_words": 20,
+      "loop_ratio": 0.7593181818181818,
+      "visited_cells": 249,
+      "cos_continuity_gap": 0.10529317725055065,
+      "pre_ext_auc": 0.7869674185463659,
+      "pre_int_auc": 0.8020050125313283,
+      "pre_delta_auc": 0.015037593984962405
+    },
+    {
+      "regime": "Abl-2: No-MB",
+      "seed": 105,
+      "n_plans": 177,
+      "realized_rate": 0.9322033898305084,
+      "mean_pred_error": 0.11454802259887005,
+      "mean_hp": 15.37206818181814,
+      "deaths": 2,
+      "crisis_rate": 0.07772727272727273,
+      "rain_shelter_rate": 0.043333333333333335,
+      "nest_blocks": 112,
+      "roof_blocks": 0,
+      "shared_words": 16,
+      "loop_ratio": 0.8029545454545455,
+      "visited_cells": 229,
+      "cos_continuity_gap": 0.1328062101325601,
+      "pre_ext_auc": 0.75,
+      "pre_int_auc": 0.7449494949494949,
+      "pre_delta_auc": -0.005050505050505083
+    },
+    {
+      "regime": "Abl-3: Solo",
+      "seed": 101,
+      "n_plans": 175,
+      "realized_rate": 0.9542857142857143,
+      "mean_pred_error": 0.09506285714285716,
+      "mean_hp": 18.479977272727325,
+      "deaths": 0,
+      "crisis_rate": 0.011136363636363637,
+      "rain_shelter_rate": 0.6844444444444444,
+      "nest_blocks": 100,
+      "roof_blocks": 24,
+      "shared_words": 0,
+      "loop_ratio": 0.7895454545454546,
+      "visited_cells": 216,
+      "cos_continuity_gap": -0.04149385124663674,
+      "pre_ext_auc": 0.9023203592814372,
+      "pre_int_auc": 0.8473053892215568,
+      "pre_delta_auc": -0.05501497005988032
+    },
+    {
+      "regime": "Abl-3: Solo",
+      "seed": 102,
+      "n_plans": 161,
+      "realized_rate": 0.9440993788819876,
+      "mean_pred_error": 0.12242857142857141,
+      "mean_hp": 17.355477272727228,
+      "deaths": 1,
+      "crisis_rate": 0.0075,
+      "rain_shelter_rate": 0.5072222222222222,
+      "nest_blocks": 67,
+      "roof_blocks": 24,
+      "shared_words": 0,
+      "loop_ratio": 0.7868181818181819,
+      "visited_cells": 241,
+      "cos_continuity_gap": -0.016690575631071902,
+      "pre_ext_auc": 0.8771929824561403,
+      "pre_int_auc": 0.8669590643274854,
+      "pre_delta_auc": -0.010233918128654929
+    },
+    {
+      "regime": "Abl-3: Solo",
+      "seed": 103,
+      "n_plans": 156,
+      "realized_rate": 0.8076923076923077,
+      "mean_pred_error": 0.1613846153846154,
+      "mean_hp": 14.435590909090916,
+      "deaths": 1,
+      "crisis_rate": 0.14022727272727273,
+      "rain_shelter_rate": 0.46055555555555555,
+      "nest_blocks": 53,
+      "roof_blocks": 24,
+      "shared_words": 0,
+      "loop_ratio": 0.7784090909090909,
+      "visited_cells": 328,
+      "cos_continuity_gap": 0.004752516980869648,
+      "pre_ext_auc": 0.8908730158730159,
+      "pre_int_auc": 0.8903439153439153,
+      "pre_delta_auc": -0.0005291005291006012
+    },
+    {
+      "regime": "Abl-3: Solo",
+      "seed": 104,
+      "n_plans": 165,
+      "realized_rate": 0.9151515151515152,
+      "mean_pred_error": 0.13583030303030302,
+      "mean_hp": 15.802568181818133,
+      "deaths": 1,
+      "crisis_rate": 0.0625,
+      "rain_shelter_rate": 0.3977777777777778,
+      "nest_blocks": 57,
+      "roof_blocks": 24,
+      "shared_words": 0,
+      "loop_ratio": 0.7927272727272727,
+      "visited_cells": 251,
+      "cos_continuity_gap": -0.00433025904488471,
+      "pre_ext_auc": 0.7840586565752129,
+      "pre_int_auc": 0.7871333964049196,
+      "pre_delta_auc": 0.0030747398297067408
+    },
+    {
+      "regime": "Abl-3: Solo",
+      "seed": 105,
+      "n_plans": 185,
+      "realized_rate": 0.9675675675675676,
+      "mean_pred_error": 0.10872972972972975,
+      "mean_hp": 17.39927272727279,
+      "deaths": 0,
+      "crisis_rate": 0.037954545454545456,
+      "rain_shelter_rate": 0.705,
+      "nest_blocks": 100,
+      "roof_blocks": 24,
+      "shared_words": 0,
+      "loop_ratio": 0.8084090909090909,
+      "visited_cells": 239,
+      "cos_continuity_gap": 0.05006887098636592,
+      "pre_ext_auc": 0.8715083798882681,
+      "pre_int_auc": 0.8659217877094972,
+      "pre_delta_auc": -0.005586592178770888
+    }
+  ]
+}

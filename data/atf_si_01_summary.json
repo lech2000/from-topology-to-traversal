@@ -1,0 +1,180 @@
+{
+  "experiment_id": "ATF-SI-01",
+  "overall_verdict": "CONFIRMED",
+  "n_seeds": 10,
+  "regime_summary": {
+    "Full-WM-Skills": {
+      "succ_all_mean": 0.905,
+      "succ_all_sd": 0.15174906186786719,
+      "succ_early_mean": 0.8400000000000001,
+      "succ_late_mean": 0.9400000000000001,
+      "steps_all_mean": 25.865,
+      "steps_early_mean": 33.0,
+      "steps_late_mean": 23.06,
+      "exp_early_mean": 3793.6400000000003,
+      "exp_late_mean": 1151.58,
+      "hazards_all_mean": 0.185,
+      "skills_end_mean": 5.5,
+      "skill_invocations_late_mean": 2.6399999999999997
+    },
+    "WM-NoSkills": {
+      "succ_all_mean": 0.82,
+      "succ_all_sd": 0.12952906151816965,
+      "succ_early_mean": 0.8400000000000001,
+      "succ_late_mean": 0.8,
+      "steps_all_mean": 31.714999999999996,
+      "steps_early_mean": 34.519999999999996,
+      "steps_late_mean": 31.940000000000005,
+      "exp_early_mean": 4864.58,
+      "exp_late_mean": 4441.92,
+      "hazards_all_mean": 0.19,
+      "skills_end_mean": 0.0,
+      "skill_invocations_late_mean": 0.0
+    },
+    "Myopic-1Step": {
+      "succ_all_mean": 0.75,
+      "succ_all_sd": 0.19436506316151,
+      "succ_early_mean": 0.8400000000000001,
+      "succ_late_mean": 0.7,
+      "steps_all_mean": 35.64,
+      "steps_early_mean": 38.8,
+      "steps_late_mean": 34.019999999999996,
+      "exp_early_mean": 271.6,
+      "exp_late_mean": 238.14000000000001,
+      "hazards_all_mean": 0.19,
+      "skills_end_mean": 0.0,
+      "skill_invocations_late_mean": 0.0
+    },
+    "WriteOnly-NoMem": {
+      "succ_all_mean": 0.0,
+      "succ_all_sd": 0.0,
+      "succ_early_mean": 0.0,
+      "succ_late_mean": 0.0,
+      "steps_all_mean": 60.0,
+      "steps_early_mean": 60.0,
+      "steps_late_mean": 60.0,
+      "exp_early_mean": 60.0,
+      "exp_late_mean": 60.0,
+      "hazards_all_mean": 2.105,
+      "skills_end_mean": 0.0,
+      "skill_invocations_late_mean": 0.0
+    }
+  },
+  "hypotheses": {
+    "H1-SI": {
+      "verdict": "CONFIRMED",
+      "steps_reduction_pct": 30.121212121212125,
+      "exp_late_to_early_ratio": 0.30355542434179306,
+      "early_succ": 0.8400000000000001,
+      "late_succ": 0.9400000000000001,
+      "steps_test": {
+        "mean_a": 23.06,
+        "mean_b": 33.0,
+        "mean_diff": -9.94,
+        "sd_diff": 5.9397343749063785,
+        "t_stat": -5.291994213557595,
+        "p_value": 0.00024955699209627244,
+        "wilcoxon_p": 0.001953125,
+        "cohen_dz": -1.6734755079273511
+      },
+      "exp_test": {
+        "mean_a": 1151.58,
+        "mean_b": 3793.6400000000003,
+        "mean_diff": -2642.0600000000004,
+        "sd_diff": 1283.3469784555973,
+        "t_stat": -6.51026375180229,
+        "p_value": 5.5064551946507765e-05,
+        "wilcoxon_p": 0.001953125,
+        "cohen_dz": -2.058726162412836
+      },
+      "succ_test": {
+        "mean_a": 0.9400000000000001,
+        "mean_b": 0.8400000000000001,
+        "mean_diff": 0.09999999999999999,
+        "sd_diff": 0.1699673171197595,
+        "t_stat": 1.860521018838127,
+        "p_value": 0.047866954735629685,
+        "wilcoxon_p": 0.09375,
+        "cohen_dz": 0.588348405414552
+      }
+    },
+    "H2-SI": {
+      "verdict": "CONFIRMED",
+      "vs_myopic_succ": {
+        "mean_a": 0.905,
+        "mean_b": 0.75,
+        "mean_diff": 0.15499999999999997,
+        "sd_diff": 0.1234908903522847,
+        "t_stat": 3.969143277919774,
+        "p_value": 0.0016294315497638254,
+        "wilcoxon_p": 0.0078125,
+        "cohen_dz": 1.2551533117773195
+      },
+      "vs_myopic_steps": {
+        "mean_a": 25.865,
+        "mean_b": 35.64,
+        "mean_diff": -9.775,
+        "sd_diff": 4.241740339897189,
+        "t_stat": -7.28740131436125,
+        "p_value": 2.3133238180921323e-05,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -2.304478637708627
+      },
+      "vs_writeonly_succ": {
+        "mean_a": 0.905,
+        "mean_b": 0.0,
+        "mean_diff": 0.905,
+        "sd_diff": 0.15174906186786719,
+        "t_stat": 18.85916952122115,
+        "p_value": 7.616087658673018e-09,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": 5.963793046628603
+      },
+      "vs_writeonly_steps": {
+        "mean_a": 25.865,
+        "mean_b": 60.0,
+        "mean_diff": -34.135,
+        "sd_diff": 6.100002276866606,
+        "t_stat": -17.695788137524353,
+        "p_value": 1.3324736009743728e-08,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -5.595899550636587
+      }
+    },
+    "H3-SI": {
+      "verdict": "CONFIRMED",
+      "skills_compiled_mean": 5.5,
+      "late_exp_reduction_vs_noskills_pct": 74.0747244434839,
+      "exp_late_test": {
+        "mean_a": 1151.58,
+        "mean_b": 4441.92,
+        "mean_diff": -3290.34,
+        "sd_diff": 1386.4250079491014,
+        "t_stat": -7.504891080802268,
+        "p_value": 1.836922071827525e-05,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -2.3732549406817935
+      },
+      "succ_all_test": {
+        "mean_a": 0.905,
+        "mean_b": 0.82,
+        "mean_diff": 0.08499999999999999,
+        "sd_diff": 0.07835106182362107,
+        "t_stat": 3.4306312493811926,
+        "p_value": 0.0037503767437338086,
+        "wilcoxon_p": 0.009765625,
+        "cohen_dz": 1.0848608560193682
+      },
+      "steps_all_test": {
+        "mean_a": 25.865,
+        "mean_b": 31.714999999999996,
+        "mean_diff": -5.85,
+        "sd_diff": 2.006655592438987,
+        "t_stat": -9.218983258357772,
+        "p_value": 3.505388520752201e-06,
+        "wilcoxon_p": 0.0009765625,
+        "cohen_dz": -2.915298480737108
+      }
+    }
+  }
+}
