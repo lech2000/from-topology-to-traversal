@@ -1,0 +1,80 @@
+{
+  "timestamp_utc": "2026-12-03T05:30:58Z",
+  "dataset": "MaleCNS v1.0",
+  "neurons": 166700,
+  "synapses": 25582938,
+  "rewire_method": "degree_preserving_csr_index_permutation (3 seeds: 101, 202, 303)",
+  "elapsed_sec": 20.45,
+  "intact": {
+    "loom_lateralization_acc": 1.0,
+    "loom_ipsi_hz": 50.0,
+    "loom_contra_hz": 0.0,
+    "steer_lateralization_acc": 0.0833,
+    "steer_ipsi_hz": 0.6,
+    "steer_contra_hz": 0.0,
+    "epg_compass_acc": 1.0,
+    "epg_bump_coherence": 1.0,
+    "epg_delta7_hz": 2.49,
+    "mbon_baseline_hz": 0.0,
+    "mbon_evoked_hz": 13.02,
+    "mbon_evoked_gain": 13.02
+  },
+  "rewired_mean": {
+    "loom_lateralization_acc": 0.0,
+    "loom_ipsi_hz": 0.0,
+    "loom_contra_hz": 0.0,
+    "steer_lateralization_acc": 0.0,
+    "steer_ipsi_hz": 0.0,
+    "steer_contra_hz": 0.0,
+    "epg_compass_acc": 1.0,
+    "epg_bump_coherence": 1.0,
+    "epg_delta7_hz": 0.0,
+    "mbon_baseline_hz": 0.0,
+    "mbon_evoked_hz": 0.26,
+    "mbon_evoked_gain": 0.26
+  },
+  "rewired_runs": [
+    {
+      "loom_lateralization_acc": 0.0,
+      "loom_ipsi_hz": 0.0,
+      "loom_contra_hz": 0.0,
+      "steer_lateralization_acc": 0.0,
+      "steer_ipsi_hz": 0.0,
+      "steer_contra_hz": 0.0,
+      "epg_compass_acc": 1.0,
+      "epg_bump_coherence": 1.0,
+      "epg_delta7_hz": 0.0,
+      "mbon_baseline_hz": 0.0,
+      "mbon_evoked_hz": 0.0,
+      "mbon_evoked_gain": 0.0
+    },
+    {
+      "loom_lateralization_acc": 0.0,
+      "loom_ipsi_hz": 0.0,
+      "loom_contra_hz": 0.0,
+      "steer_lateralization_acc": 0.0,
+      "steer_ipsi_hz": 0.0,
+      "steer_contra_hz": 0.0,
+      "epg_compass_acc": 1.0,
+      "epg_bump_coherence": 1.0,
+      "epg_delta7_hz": 0.0,
+      "mbon_baseline_hz": 0.0,
+      "mbon_evoked_hz": 0.52,
+      "mbon_evoked_gain": 0.52
+    },
+    {
+      "loom_lateralization_acc": 0.0,
+      "loom_ipsi_hz": 0.0,
+      "loom_contra_hz": 0.0,
+      "steer_lateralization_acc": 0.0,
+      "steer_ipsi_hz": 0.0,
+      "steer_contra_hz": 0.0,
+      "epg_compass_acc": 1.0,
+      "epg_bump_coherence": 1.0,
+      "epg_delta7_hz": 0.0,
+      "mbon_baseline_hz": 0.0,
+      "mbon_evoked_hz": 0.26,
+      "mbon_evoked_gain": 0.26
+    }
+  ]
+}
